@@ -1,9 +1,33 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="hiqiu1" tvg-name="嗨球·印度甲 纳加兰vs斯雷尼迪FC 原声7" tvg-logo="https://cdn.sportnanoapi.com/football/team/0d3bb2d6888675737416820204aa951f.png" group-title="嗨球·印度甲",嗨球·印度甲 纳加兰vs斯雷尼迪FC 原声7
-https://pul-tenm.gkykp.com/live/sd-1-4660113.m3u8?txSecret=a0634536207b743e51ae36a2c1e9b3f5&txTime=6B22A158
-#EXTINF:-1 tvg-id="hiqiu2" tvg-name="嗨球·印度甲 纳加兰vs斯雷尼迪FC 直播1" tvg-logo="https://cdn.sportnanoapi.com/football/team/0d3bb2d6888675737416820204aa951f.png" group-title="嗨球·印度甲",嗨球·印度甲 纳加兰vs斯雷尼迪FC 直播1
-https://hello.ooo0ooo.top/live/4660113.m3u8
-#EXTINF:-1 tvg-id="hiqiu3" tvg-name="嗨球·葡U23 本菲卡U23vs波尔蒂芒人U23 原声1" tvg-logo="https://cdn.sportnanoapi.com/football/team/158892ca646a44bfa5a7b9730da1ed21.png" group-title="嗨球·葡U23",嗨球·葡U23 本菲卡U23vs波尔蒂芒人U23 原声1
-https://pul-tenm.gkykp.com/live/sd-1-4609555.m3u8?txSecret=88175590fc1214fc722b8b8351ed465f&txTime=6B22A158
-#EXTINF:-1 tvg-id="hiqiu4" tvg-name="嗨球·葡U23 本菲卡U23vs波尔蒂芒人U23 直播4" tvg-logo="https://cdn.sportnanoapi.com/football/team/158892ca646a44bfa5a7b9730da1ed21.png" group-title="嗨球·葡U23",嗨球·葡U23 本菲卡U23vs波尔蒂芒人U23 直播4
+#EXTINF:-1 tvg-id="hiqiu1" tvg-name="嗨球·埃及超 艾尔格纳vs西梅德斯 原声3" tvg-logo="https://cdn.sportnanoapi.com/football/team/35e665fa4086e183fda582249d625c2b.png" group-title="嗨球·埃及超",嗨球·埃及超 艾尔格纳vs西梅德斯 原声3
+https://pul-tenm.gkykp.com/live/sd-1-4614760.m3u8?txSecret=b1a213a343a9776af5fd1e0ef1f9bd89&txTime=6B22A9C8
+#EXTINF:-1 tvg-id="hiqiu2" tvg-name="嗨球·埃及超 艾尔格纳vs西梅德斯 直播3" tvg-logo="https://cdn.sportnanoapi.com/football/team/35e665fa4086e183fda582249d625c2b.png" group-title="嗨球·埃及超",嗨球·埃及超 艾尔格纳vs西梅德斯 直播3
+https://hello.ooo0ooo.top/live/4614760.m3u8
+#EXTINF:-1 tvg-id="hiqiu3" tvg-name="嗨球·沙特超 哈森姆vs胡拜尔库迪西亚 原声2" tvg-logo="https://cdn.sportnanoapi.com/football/team/a2246a99fffe73bb4274e59b10d95f2d.png" group-title="嗨球·沙特超",嗨球·沙特超 哈森姆vs胡拜尔库迪西亚 原声2
+https://pul-tenm.gkykp.com/live/sd-1-4599678.m3u8?txSecret=f1545ebfb7467453d718fdc57f94b5b1&txTime=6B22A9C8
+#EXTINF:-1 tvg-id="hiqiu4" tvg-name="嗨球·沙特超 哈森姆vs胡拜尔库迪西亚 直播9" tvg-logo="https://cdn.sportnanoapi.com/football/team/a2246a99fffe73bb4274e59b10d95f2d.png" group-title="嗨球·沙特超",嗨球·沙特超 哈森姆vs胡拜尔库迪西亚 直播9
+https://hello.ooo0ooo.top/live/4599678.m3u8
+#EXTINF:-1 tvg-id="hiqiu5" tvg-name="嗨球·葡U23 埃什特雷拉U23vs吉维森特U23 原声6" tvg-logo="https://cdn.sportnanoapi.com/football/team/09645e4b4538fcbe06e5a64ecfd40fd5.png" group-title="嗨球·葡U23",嗨球·葡U23 埃什特雷拉U23vs吉维森特U23 原声6
+https://pul-tenm.gkykp.com/live/sd-1-4609556.m3u8?txSecret=3cf6bab81d7069efb93ea3104d21b7c7&txTime=6B22A9C8
+#EXTINF:-1 tvg-id="hiqiu6" tvg-name="嗨球·葡U23 埃什特雷拉U23vs吉维森特U23 直播10" tvg-logo="https://cdn.sportnanoapi.com/football/team/09645e4b4538fcbe06e5a64ecfd40fd5.png" group-title="嗨球·葡U23",嗨球·葡U23 埃什特雷拉U23vs吉维森特U23 直播10
+https://hello.ooo0ooo.top/live/4609556.m3u8
+#EXTINF:-1 tvg-id="hiqiu7" tvg-name="嗨球·葡U23 本菲卡U23vs波尔蒂芒人U23 原声1" tvg-logo="https://cdn.sportnanoapi.com/football/team/158892ca646a44bfa5a7b9730da1ed21.png" group-title="嗨球·葡U23",嗨球·葡U23 本菲卡U23vs波尔蒂芒人U23 原声1
+https://pul-tenm.gkykp.com/live/sd-1-4609555.m3u8?txSecret=6d83160dd0311aca90a362555cc3b5ff&txTime=6B22A9C8
+#EXTINF:-1 tvg-id="hiqiu8" tvg-name="嗨球·葡U23 本菲卡U23vs波尔蒂芒人U23 直播4" tvg-logo="https://cdn.sportnanoapi.com/football/team/158892ca646a44bfa5a7b9730da1ed21.png" group-title="嗨球·葡U23",嗨球·葡U23 本菲卡U23vs波尔蒂芒人U23 直播4
 https://hello.ooo0ooo.top/live/4609555.m3u8
+#EXTINF:-1 tvg-id="hiqiu9" tvg-name="嗨球·葡U23 维塞乌U23vs阿维河U23 原声4" tvg-logo="https://cdn.sportnanoapi.com/football/team/d48bf087cac6d7c3f62fb7c8d55f89b5.png" group-title="嗨球·葡U23",嗨球·葡U23 维塞乌U23vs阿维河U23 原声4
+https://pul-tenm.gkykp.com/live/sd-1-4609554.m3u8?txSecret=69253cba7c75bdd44546e987c3e84464&txTime=6B22A9C8
+#EXTINF:-1 tvg-id="hiqiu10" tvg-name="嗨球·葡U23 维塞乌U23vs阿维河U23 直播5" tvg-logo="https://cdn.sportnanoapi.com/football/team/d48bf087cac6d7c3f62fb7c8d55f89b5.png" group-title="嗨球·葡U23",嗨球·葡U23 维塞乌U23vs阿维河U23 直播5
+https://hello.ooo0ooo.top/live/4609554.m3u8
+#EXTINF:-1 tvg-id="hiqiu11" tvg-name="嗨球·葡U23 维泽拉U23vs摩里伦斯U23 原声10" tvg-logo="https://cdn.sportnanoapi.com/football/team/dc067cd47969d48c3b6001d9350be407.png" group-title="嗨球·葡U23",嗨球·葡U23 维泽拉U23vs摩里伦斯U23 原声10
+https://pul-tenm.gkykp.com/live/sd-1-4609733.m3u8?txSecret=af318c1961fd0c9d3ff1396a5e5c5659&txTime=6B22A9C8
+#EXTINF:-1 tvg-id="hiqiu12" tvg-name="嗨球·葡U23 维泽拉U23vs摩里伦斯U23 直播26" tvg-logo="https://cdn.sportnanoapi.com/football/team/dc067cd47969d48c3b6001d9350be407.png" group-title="嗨球·葡U23",嗨球·葡U23 维泽拉U23vs摩里伦斯U23 直播26
+https://hello.ooo0ooo.top/live/4609733.m3u8
+#EXTINF:-1 tvg-id="hiqiu13" tvg-name="嗨球·葡U23 雷克索斯U23vs辛达卡拉U23 原声8" tvg-logo="https://cdn.sportnanoapi.com/football/team/d5db95a6441ae92e5dd150663f89dc64.png" group-title="嗨球·葡U23",嗨球·葡U23 雷克索斯U23vs辛达卡拉U23 原声8
+https://pul-tenm.gkykp.com/live/sd-1-4609558.m3u8?txSecret=7d5aea3fddd347b88f3c2d1473037919&txTime=6B22A9C8
+#EXTINF:-1 tvg-id="hiqiu14" tvg-name="嗨球·葡U23 雷克索斯U23vs辛达卡拉U23 直播23" tvg-logo="https://cdn.sportnanoapi.com/football/team/d5db95a6441ae92e5dd150663f89dc64.png" group-title="嗨球·葡U23",嗨球·葡U23 雷克索斯U23vs辛达卡拉U23 直播23
+https://hello.ooo0ooo.top/live/4609558.m3u8
+#EXTINF:-1 tvg-id="hiqiu15" tvg-name="嗨球·葡U23 马里迪莫U23vs埃斯托里尔U23 原声9" tvg-logo="https://cdn.sportnanoapi.com/football/team/1200b6dfbb0a5c057c0eb833fc675606.png" group-title="嗨球·葡U23",嗨球·葡U23 马里迪莫U23vs埃斯托里尔U23 原声9
+https://pul-tenm.gkykp.com/live/sd-1-4609559.m3u8?txSecret=024e6557d0e07a2b4aa47f67e6be2bda&txTime=6B22A9C8
+#EXTINF:-1 tvg-id="hiqiu16" tvg-name="嗨球·葡U23 马里迪莫U23vs埃斯托里尔U23 直播24" tvg-logo="https://cdn.sportnanoapi.com/football/team/1200b6dfbb0a5c057c0eb833fc675606.png" group-title="嗨球·葡U23",嗨球·葡U23 马里迪莫U23vs埃斯托里尔U23 直播24
+https://hello.ooo0ooo.top/live/4609559.m3u8
