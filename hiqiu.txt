@@ -1,5 +1,5 @@
-嗨球·NBA 湖人vs鹈鹕 中文解说25,https://hdl4.hzzdkj.cn/live/59468501.m3u8
-嗨球·NBA 湖人vs鹈鹕 原声14,https://pul-tenm.gkykp.com/live/hd-en-2-3931807.m3u8?txSecret=26ce3359848f1e938a6d1342a1259f61&txTime=6B221710
-嗨球·NBA 湖人vs鹈鹕 直播1,https://hello.ooo0ooo.top/live/3931807.m3u8
-嗨球·NCAA 斯坦福大学vs北科罗拉多大学 原声19,https://pul-tenm.gkykp.com/live/sd-2-3953205.m3u8?txSecret=b8b332c062f39cac5c56c66e63cb209b&txTime=6B221710
-嗨球·NCAA 斯坦福大学vs北科罗拉多大学 直播19,https://hello.ooo0ooo.top/live/3953205.m3u8
+嗨球·孟加拉杯 达卡流浪者vs孟加拉国警察 原声4,https://pul-tenm.gkykp.com/live/sd-1-4651501.m3u8?txSecret=581bda2d44065f40403f6e50d31aeed1&txTime=6B225310
+嗨球·孟加拉杯 达卡流浪者vs孟加拉国警察 直播3,https://hello.ooo0ooo.top/live/4651501.m3u8
+嗨球·澳女篮 UC首都女篮vs悉尼火焰女篮 原声1,https://pul-tenm.gkykp.com/live/hd-en-2-3925809.m3u8?txSecret=fc913e65ffcf7002d9edef98be683492&txTime=6B225310
+嗨球·澳女篮 UC首都女篮vs悉尼火焰女篮 直播6,https://hello.ooo0ooo.top/live/3925809.m3u8
+嗨球·澳超 阿德莱德联vs布里斯班狮吼 原声2,https://pul-tenm.gkykp.com/live/hd-en-1-4590465.m3u8?txSecret=56e38fc09c65461d2b7973fa7251a767&txTime=6B225310
