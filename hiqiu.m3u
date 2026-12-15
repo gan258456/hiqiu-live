@@ -1,11 +1,35 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="hiqiu1" tvg-name="嗨球·孟加拉杯 达卡流浪者vs孟加拉国警察 原声4" tvg-logo="https://cdn.sportnanoapi.com/football/team/db3ee1a7bb10684d84e5810ea0566519.png" group-title="嗨球·孟加拉杯",嗨球·孟加拉杯 达卡流浪者vs孟加拉国警察 原声4
-https://pul-tenm.gkykp.com/live/sd-1-4651501.m3u8?txSecret=f03d0a0ac9c6531cd3b7a7c21d364b6d&txTime=6B225D60
-#EXTINF:-1 tvg-id="hiqiu2" tvg-name="嗨球·孟加拉杯 达卡流浪者vs孟加拉国警察 直播3" tvg-logo="https://cdn.sportnanoapi.com/football/team/db3ee1a7bb10684d84e5810ea0566519.png" group-title="嗨球·孟加拉杯",嗨球·孟加拉杯 达卡流浪者vs孟加拉国警察 直播3
-https://hello.ooo0ooo.top/live/4651501.m3u8
-#EXTINF:-1 tvg-id="hiqiu3" tvg-name="嗨球·澳女篮 UC首都女篮vs悉尼火焰女篮 原声1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/0bf8d00e9a4df141d819d0be02302d42.png" group-title="嗨球·澳女篮",嗨球·澳女篮 UC首都女篮vs悉尼火焰女篮 原声1
-https://pul-tenm.gkykp.com/live/hd-en-2-3925809.m3u8?txSecret=1f9a27052e6c6b0020e89bed25f47152&txTime=6B225D60
-#EXTINF:-1 tvg-id="hiqiu4" tvg-name="嗨球·澳女篮 UC首都女篮vs悉尼火焰女篮 直播6" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/0bf8d00e9a4df141d819d0be02302d42.png" group-title="嗨球·澳女篮",嗨球·澳女篮 UC首都女篮vs悉尼火焰女篮 直播6
-https://hello.ooo0ooo.top/live/3925809.m3u8
-#EXTINF:-1 tvg-id="hiqiu5" tvg-name="嗨球·澳超 阿德莱德联vs布里斯班狮吼 原声2" tvg-logo="https://cdn.sportnanoapi.com/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png" group-title="嗨球·澳超",嗨球·澳超 阿德莱德联vs布里斯班狮吼 原声2
-https://pul-tenm.gkykp.com/live/hd-en-1-4590465.m3u8?txSecret=f9ae2486d2fdfe14030814b257a3e452&txTime=6B225D60
+#EXTINF:-1 tvg-id="hiqiu1" tvg-name="嗨球·CBA 深圳vs山东 原声18" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/fb44eee02df789207dee98898982cc16.png" group-title="嗨球·CBA",嗨球·CBA 深圳vs山东 原声18
+https://pul-tenm.gkykp.com/live/hd-zh-2-3941170.m3u8?txSecret=40842cb7371011776296e4dd1bae3416&txTime=6B227DB8
+#EXTINF:-1 tvg-id="hiqiu2" tvg-name="嗨球·CBA 青岛vs新疆 原声17" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/8265cde14b18d7e3716bb1e0b0aed623.png" group-title="嗨球·CBA",嗨球·CBA 青岛vs新疆 原声17
+https://pul-tenm.gkykp.com/live/hd-zh-2-3941169.m3u8?txSecret=be9050b9bfeffe2512f2ac98e9f9e671&txTime=6B227DB8
+#EXTINF:-1 tvg-id="hiqiu3" tvg-name="嗨球·WCBA 合肥文旅女篮vs上海浦发银行女篮 原声2" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/n1c29ee5db33794e61fb8eb067fd8921c.png" group-title="嗨球·WCBA",嗨球·WCBA 合肥文旅女篮vs上海浦发银行女篮 原声2
+https://pul-tenm.gkykp.com/live/hd-zh-2-3958961.m3u8?txSecret=e2306cc5d7bb0af1ff5c1b3ffc488cdc&txTime=6B227DB8
+#EXTINF:-1 tvg-id="hiqiu4" tvg-name="嗨球·WCBA 合肥文旅女篮vs上海浦发银行女篮 直播15" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/n1c29ee5db33794e61fb8eb067fd8921c.png" group-title="嗨球·WCBA",嗨球·WCBA 合肥文旅女篮vs上海浦发银行女篮 直播15
+https://hello.ooo0ooo.top/live/3958961.m3u8
+#EXTINF:-1 tvg-id="hiqiu5" tvg-name="嗨球·WCBA 山西竹叶青酒女篮vs山东赤水河酒女篮 原声4" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/3afdfda57ca6ef4d3d875f098902f58f.png" group-title="嗨球·WCBA",嗨球·WCBA 山西竹叶青酒女篮vs山东赤水河酒女篮 原声4
+https://pul-tenm.gkykp.com/live/hd-zh-2-3958962.m3u8?txSecret=a413867ff27a1bceda8a1bcc862419cf&txTime=6B227DB8
+#EXTINF:-1 tvg-id="hiqiu6" tvg-name="嗨球·WCBA 陕西榆林天泽女篮vs浙江稠州银行女篮 原声12" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/2c046fb3599d535c058f4dfb24b8657b.png" group-title="嗨球·WCBA",嗨球·WCBA 陕西榆林天泽女篮vs浙江稠州银行女篮 原声12
+https://pul-tenm.gkykp.com/live/hd-zh-2-3958963.m3u8?txSecret=c4522df3c14be77eac45eb3b14cb42b3&txTime=6B227DB8
+#EXTINF:-1 tvg-id="hiqiu7" tvg-name="嗨球·WCBA 陕西榆林天泽女篮vs浙江稠州银行女篮 直播13" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/2c046fb3599d535c058f4dfb24b8657b.png" group-title="嗨球·WCBA",嗨球·WCBA 陕西榆林天泽女篮vs浙江稠州银行女篮 直播13
+https://hello.ooo0ooo.top/live/3958963.m3u8
+#EXTINF:-1 tvg-id="hiqiu8" tvg-name="嗨球·中NBL 合肥狂风vs重庆苏科雄狮 原声15" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/7414cf3518e0d92239294d83fcd4fa4b.png" group-title="嗨球·中NBL",嗨球·中NBL 合肥狂风vs重庆苏科雄狮 原声15
+https://pul-tenm.gkykp.com/live/sd-2-3960600.m3u8?txSecret=90bc968ec440e7f3e657af0ff80aba55&txTime=6B227DB8
+#EXTINF:-1 tvg-id="hiqiu9" tvg-name="嗨球·中NBL 合肥狂风vs重庆苏科雄狮 直播11" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/7414cf3518e0d92239294d83fcd4fa4b.png" group-title="嗨球·中NBL",嗨球·中NBL 合肥狂风vs重庆苏科雄狮 直播11
+https://hello.ooo0ooo.top/live/3960600.m3u8
+#EXTINF:-1 tvg-id="hiqiu10" tvg-name="嗨球·中NBL 湖北文旅vs杭州经纬 原声14" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/72fc88cbf690df39b8d202b4b449feb8.png" group-title="嗨球·中NBL",嗨球·中NBL 湖北文旅vs杭州经纬 原声14
+https://pul-tenm.gkykp.com/live/sd-2-3960599.m3u8?txSecret=097d7cd2001fae71c49cc006e7c280cb&txTime=6B227DB8
+#EXTINF:-1 tvg-id="hiqiu11" tvg-name="嗨球·中NBL 湖北文旅vs杭州经纬 直播10" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/72fc88cbf690df39b8d202b4b449feb8.png" group-title="嗨球·中NBL",嗨球·中NBL 湖北文旅vs杭州经纬 直播10
+https://hello.ooo0ooo.top/live/3960599.m3u8
+#EXTINF:-1 tvg-id="hiqiu12" tvg-name="嗨球·印度甲 西钱马里FCvs喀拉拉邦 原声10" tvg-logo="https://cdn.sportnanoapi.com/football/team/205111004b08c5b99ee531ade038964e.png" group-title="嗨球·印度甲",嗨球·印度甲 西钱马里FCvs喀拉拉邦 原声10
+https://pul-tenm.gkykp.com/live/sd-1-4660112.m3u8?txSecret=5da5b467547c4a9b935de0720bcb6445&txTime=6B227DB8
+#EXTINF:-1 tvg-id="hiqiu13" tvg-name="嗨球·日篮B2 东京联合vs福井吹风 原声8" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/42a97215019ab03ef4f0cd8166e62904.png" group-title="嗨球·日篮B2",嗨球·日篮B2 东京联合vs福井吹风 原声8
+https://pul-tenm.gkykp.com/live/sd-2-3934810.m3u8?txSecret=73ac822b9a0fcc706a4573c69b697791&txTime=6B227DB8
+#EXTINF:-1 tvg-id="hiqiu14" tvg-name="嗨球·日篮B2 东京联合vs福井吹风 直播8" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/42a97215019ab03ef4f0cd8166e62904.png" group-title="嗨球·日篮B2",嗨球·日篮B2 东京联合vs福井吹风 直播8
+https://hello.ooo0ooo.top/live/3934810.m3u8
+#EXTINF:-1 tvg-id="hiqiu15" tvg-name="嗨球·日篮B2 熊本火山vs鹿儿岛列布尼斯 原声9" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f3a904c6ca7e5ec78c504c2fedac9234.png" group-title="嗨球·日篮B2",嗨球·日篮B2 熊本火山vs鹿儿岛列布尼斯 原声9
+https://pul-tenm.gkykp.com/live/sd-2-3934959.m3u8?txSecret=e04203f64c8b7d5c28dc4d835e94c5cc&txTime=6B227DB8
+#EXTINF:-1 tvg-id="hiqiu16" tvg-name="嗨球·日篮B2 熊本火山vs鹿儿岛列布尼斯 直播9" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f3a904c6ca7e5ec78c504c2fedac9234.png" group-title="嗨球·日篮B2",嗨球·日篮B2 熊本火山vs鹿儿岛列布尼斯 直播9
+https://hello.ooo0ooo.top/live/3934959.m3u8
+#EXTINF:-1 tvg-id="hiqiu17" tvg-name="嗨球·葡U23 法鲁人体育U23vs费尔格拉斯U23 原声1" tvg-logo="https://cdn.sportnanoapi.com/football/team/edc92b9e77bc242d84f4d1332d09d311.png" group-title="嗨球·葡U23",嗨球·葡U23 法鲁人体育U23vs费尔格拉斯U23 原声1
+https://pul-tenm.gkykp.com/live/sd-1-4609732.m3u8?txSecret=94423d56d7c4aa663df410593312a1e8&txTime=6B227DB8
