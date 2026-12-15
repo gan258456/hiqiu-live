@@ -34,3 +34,19 @@ python3 hiqiu2m3u.py --serve 8099    # 起 HTTP 服务给电视用
 ```
 
 仅供个人自用，不要公开分发。
+
+## JRKAN 直播（m.jrs33.com）源
+
+仓库里多了 `jrs2m3u.py`，会把 [JRKAN 直播](https://m.jrs33.com/) 的比赛线路解析成 m3u8 并追加到 `hiqiu.m3u`，`group-title` 以 `JRS·` 开头，可和嗨球的分开。
+
+**当前实测状态：0 条可用。** 2026-12-15 检测：
+
+| 站点线路 | 实际落点 | 结果 |
+| --- | --- | --- |
+| 比赛 直播①/②/③（三套镜像 play.sportsteam368.com / play.jgdhds.com / play.sportsteam7777.com） | `hdl3.hwshb.com` | 域名已注销（NXDOMAIN），播放 100% 失败 |
+| 纬来体育（常驻频道） | `hlsz.yjjcfw.com` | 域名已注销（NXDOMAIN） |
+
+所以脚本的规则是**严格体检**：域名解析不了、404/410、拿不到 `#EXTM3U` 的一律丢弃，宁可一条不写也不往订阅里塞死链。
+等站点换回可用 CDN 之后，下一轮运行会自动把这些频道并进来 —— 手动点一次 `Run workflow` 即可验证。
+
+另外 GitHub 的海外 runner 打开 m.jrs33.com 列表会超时（站点对境外 IP 不友好），这也是它经常输出「抓到比赛 0 场」的原因，属于正常现象，不会影响嗨球那部分。
