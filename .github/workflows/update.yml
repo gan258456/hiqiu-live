@@ -18,8 +18,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: 生成直播源
+      - name: 生成嗨球直播源
         run: python3 hiqiu2m3u.py --out .
+
+      - name: 并入 JRKAN(jrs33) 直播源
+        # jrs33 的播放页是 JS 渲染的，需要无头浏览器；线路逐条体检，死链一律不写入
+        continue-on-error: true
+        run: |
+          python3 -m pip install --quiet playwright
+          python3 -m playwright install --with-deps chromium
+          python3 jrs2m3u.py --append hiqiu.m3u
 
       - name: 提交更新
         run: |
