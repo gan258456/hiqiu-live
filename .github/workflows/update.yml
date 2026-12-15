@@ -1,0 +1,34 @@
+name: 更新嗨球直播源
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hiqiu-refresh
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 生成直播源
+        run: python3 hiqiu2m3u.py --out .
+
+      - name: 提交更新
+        run: |
+          git config user.name "hiqiu-bot"
+          git config user.email "hiqiu-bot@users.noreply.github.com"
+          git add hiqiu.m3u hiqiu.txt
+          if git diff --cached --quiet; then
+            echo "内容没有变化，跳过提交"
+          else
+            git commit -m "chore: refresh $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
