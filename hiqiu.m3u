@@ -1,7 +1,11 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="hiqiu1" tvg-name="嗨球·NBA 湖人vs鹈鹕 61-64 中文解说25" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png" group-title="嗨球·NBA",嗨球·NBA 湖人vs鹈鹕 61-64 中文解说25
+#EXTINF:-1 tvg-id="hiqiu1" tvg-name="嗨球·NBA 湖人vs鹈鹕 中文解说25" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png" group-title="嗨球·NBA",嗨球·NBA 湖人vs鹈鹕 中文解说25
 https://hdl4.hzzdkj.cn/live/59468501.m3u8
-#EXTINF:-1 tvg-id="hiqiu2" tvg-name="嗨球·NBA 湖人vs鹈鹕 61-64 直播1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png" group-title="嗨球·NBA",嗨球·NBA 湖人vs鹈鹕 61-64 直播1
+#EXTINF:-1 tvg-id="hiqiu2" tvg-name="嗨球·NBA 湖人vs鹈鹕 原声14" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png" group-title="嗨球·NBA",嗨球·NBA 湖人vs鹈鹕 原声14
+https://pul-tenm.gkykp.com/live/hd-en-2-3931807.m3u8?txSecret=26ce3359848f1e938a6d1342a1259f61&txTime=6B221710
+#EXTINF:-1 tvg-id="hiqiu3" tvg-name="嗨球·NBA 湖人vs鹈鹕 直播1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png" group-title="嗨球·NBA",嗨球·NBA 湖人vs鹈鹕 直播1
 https://hello.ooo0ooo.top/live/3931807.m3u8
-#EXTINF:-1 tvg-id="hiqiu3" tvg-name="嗨球·NCAA 斯坦福大学vs北科罗拉多大学 71-58 直播19" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/0660145d02d7434f8659c648f9c87ecc.png" group-title="嗨球·NCAA",嗨球·NCAA 斯坦福大学vs北科罗拉多大学 71-58 直播19
+#EXTINF:-1 tvg-id="hiqiu4" tvg-name="嗨球·NCAA 斯坦福大学vs北科罗拉多大学 原声19" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/0660145d02d7434f8659c648f9c87ecc.png" group-title="嗨球·NCAA",嗨球·NCAA 斯坦福大学vs北科罗拉多大学 原声19
+https://pul-tenm.gkykp.com/live/sd-2-3953205.m3u8?txSecret=b8b332c062f39cac5c56c66e63cb209b&txTime=6B221710
+#EXTINF:-1 tvg-id="hiqiu5" tvg-name="嗨球·NCAA 斯坦福大学vs北科罗拉多大学 直播19" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/0660145d02d7434f8659c648f9c87ecc.png" group-title="嗨球·NCAA",嗨球·NCAA 斯坦福大学vs北科罗拉多大学 直播19
 https://hello.ooo0ooo.top/live/3953205.m3u8
