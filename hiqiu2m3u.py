@@ -58,14 +58,22 @@ def fetch_matches():
     return uniq
 
 
+DEAD_CODES = (404, 410)   # 只有明确“没有这一路”才剔除
+
+
 def check_hls(url):
-    """探测 m3u8 是否真能播：200 且首行是 #EXTM3U"""
+    """探测 m3u8。返回 (可播, 状态码)
+    404/410 -> 该线路确实没上线，剔除
+    403/超时/连接失败 -> 可能是地域封锁或防盗链参数过期，保留（换网络/换时间可能就通）
+    """
     try:
         st, data = http_get(url, limit=4000)
         head = data[:400].decode("utf-8", "ignore")
-        return st == 200 and "#EXTM3U" in head
+        return (st == 200 and "#EXTM3U" in head), st
+    except urllib.error.HTTPError as e:
+        return False, e.code
     except Exception:
-        return False
+        return False, 0
 
 
 def build(matches, do_check=True, with_upcoming=False):
@@ -78,8 +86,6 @@ def build(matches, do_check=True, with_upcoming=False):
         home = (m.get("home") or {}).get("name", "").strip()
         away = (m.get("away") or {}).get("name", "").strip()
         status = m.get("status") or ""
-        hs, as_ = m.get("hs"), m.get("as")
-        score = f" {hs}-{as_}" if isinstance(hs, int) and isinstance(as_, int) and status == "live" else ""
         logo = (m.get("home") or {}).get("logo") or ""
         heat = m.get("heat") or 0
         for s in signals:
@@ -88,7 +94,7 @@ def build(matches, do_check=True, with_upcoming=False):
                 continue
             tag = (s.get("name") or "源").strip()
             # 频道名：嗨球·NBA 火箭vs尼克斯 中文解说27
-            name = f"嗨球·{league} {home}vs{away}{score} {tag}".replace("  ", " ")
+            name = f"嗨球·{league} {home}vs{away} {tag}".replace("  ", " ")
             jobs.append({
                 "name": name,
                 "url": src,
@@ -107,10 +113,13 @@ def build(matches, do_check=True, with_upcoming=False):
 
     if do_check and uniq:
         with ThreadPoolExecutor(max_workers=8) as ex:
-            oks = list(ex.map(lambda j: check_hls(j["url"]), uniq))
-        good = [j for j, ok in zip(uniq, oks) if ok]
-        print(f"  探测 {len(uniq)} 路，可用 {len(good)} 路")
-        uniq = good
+            res = list(ex.map(lambda j: check_hls(j["url"]), uniq))
+        kept, dropped = [], []
+        for j, (ok, code) in zip(uniq, res):
+            (kept if (ok or code not in DEAD_CODES) else dropped).append(j if (ok or code not in DEAD_CODES) else (j, code))
+        okn = sum(1 for ok, _ in res if ok)
+        print(f"  探测 {len(uniq)} 路：可播 {okn} 路，疑似地域/防盗链 {len(kept)-okn} 路，确认失效剔除 {len(dropped)} 路")
+        uniq = kept
     uniq.sort(key=lambda j: (not j["live"], -j["heat"], j["name"]))
     return uniq
 
