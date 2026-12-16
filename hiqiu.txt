@@ -1,13 +1,13 @@
 嗨球·NBA 骑士vs马刺 中文解说13,https://hdl4.hzzdkj.cn/live/99897223.m3u8
-嗨球·NBA 骑士vs马刺 原声13,https://pul-tenm.gkykp.com/live/hd-en-2-3931808.m3u8?txSecret=bb47d7e4927348e1067b222f1fbea1b7&txTime=6B233AA0
+嗨球·NBA 骑士vs马刺 原声13,https://pul-tenm.gkykp.com/live/hd-en-2-3931808.m3u8?txSecret=238a9a79f228d7e5b55b64603ad72d38&txTime=6B233ED9
 嗨球·NBA 骑士vs马刺 直播2,https://hello.ooo0ooo.top/live/3931808.m3u8
 嗨球·NCAA 中田纳西州立大学vs奥本大学 直播15,https://hello.ooo0ooo.top/live/3953172.m3u8
 嗨球·NCAA 北卡罗莱纳大学vs北卡罗莱纳州立大学 原声1,https://pul-tenm.gkykp.com/live/sd-2-3952005.m3u8?txSecret=c2cc01cf0e2a0cf30b44802707d9a972&txTime=6B233939
 嗨球·NCAA 匹兹堡大学vs德雷塞尔大学 原声7,https://pul-tenm.gkykp.com/live/sd-2-3952157.m3u8?txSecret=84c679c1effc7fda30636f4c93d3f390&txTime=6B232948
-嗨球·NCAA 康涅狄格大学vs特拉华州立大学 原声8,https://pul-tenm.gkykp.com/live/sd-2-3951985.m3u8?txSecret=76b5f7142bf818a15d5ef4abe2dd7645&txTime=6B233AA0
+嗨球·NCAA 康涅狄格大学vs特拉华州立大学 原声8,https://pul-tenm.gkykp.com/live/sd-2-3951985.m3u8?txSecret=809a5f671993281c9928e9c63a1a5b3e&txTime=6B233ED9
 嗨球·NCAA 康涅狄格大学vs特拉华州立大学 直播11,https://hello.ooo0ooo.top/live/3951985.m3u8
-嗨球·NCAA 杜克大学vs坎贝尔大学 原声9,https://pul-tenm.gkykp.com/live/sd-2-3953306.m3u8?txSecret=b5ba11a5a2f32ceac74772039ef15c53&txTime=6B233AA0
+嗨球·NCAA 杜克大学vs坎贝尔大学 原声9,https://pul-tenm.gkykp.com/live/sd-2-3953306.m3u8?txSecret=6eec9c9c7c77be9c5d20f9a17f1f3e69&txTime=6B233ED9
 嗨球·NCAA 杜克大学vs坎贝尔大学 直播12,https://hello.ooo0ooo.top/live/3953306.m3u8
-嗨球·哥伦杯 卡利美洲vs云斯卡尔达斯 原声11,https://pul-tenm.gkykp.com/live/sd-1-4678924.m3u8?txSecret=297709e9e419a166730305b635b00b7d&txTime=6B233AA0
+嗨球·哥伦杯 卡利美洲vs云斯卡尔达斯 原声11,https://pul-tenm.gkykp.com/live/sd-1-4678924.m3u8?txSecret=1418864c7d33a12b66307cc6fd14f307&txTime=6B233ED9
 嗨球·哥伦杯 卡利美洲vs云斯卡尔达斯 直播1,https://hello.ooo0ooo.top/live/4678924.m3u8
 嗨球·NBA 开拓者vs掘金 中文解说2,https://hdl4.hzzdkj.cn/live/44382785.m3u8
