@@ -1,3 +1,12 @@
-嗨球·女足协杯 江苏南京女足vs北京城建女足 直播3,https://hello.ooo0ooo.top/live/4679589.m3u8
-嗨球·越青锦U19 人民公安U19vsPVF越南U19 原声3,https://pul-tenm.gkykp.com/live/sd-1-4680423.m3u8?txSecret=0b1a4f2122050746cb33835a30988843&txTime=6B24E3C8
-嗨球·越青锦U19 人民公安U19vsPVF越南U19 直播4,https://hello.ooo0ooo.top/live/4680423.m3u8
+嗨球·俄篮超 尤格拉vs希姆基 原声6,https://pul-tenm.gkykp.com/live/sd-2-3939617.m3u8?txSecret=fa01f5000901306f3a19eaf099085ae4&txTime=6B2544D0
+嗨球·俄篮超 尤格拉vs希姆基 直播2,https://hello.ooo0ooo.top/live/3939617.m3u8
+嗨球·俄篮超 车里雅宾斯克奥林匹克vs莫斯科中央陆军B队 原声7,https://pul-tenm.gkykp.com/live/sd-2-3939680.m3u8?txSecret=8c90db8f83f3ab90f62f03dab9788525&txTime=6B2544D0
+嗨球·俄篮超 车里雅宾斯克奥林匹克vs莫斯科中央陆军B队 直播11,https://hello.ooo0ooo.top/live/3939680.m3u8
+嗨球·俄篮超 马钢城冶金vs格罗兹尼迪纳摩 原声9,https://pul-tenm.gkykp.com/live/sd-2-3939710.m3u8?txSecret=7495466686607b5f3aecb332fb707360&txTime=6B2544D0
+嗨球·俄篮超 马钢城冶金vs格罗兹尼迪纳摩 直播20,https://hello.ooo0ooo.top/live/3939710.m3u8
+嗨球·印度超 班加罗尔vs东孟加拉 原声1,https://pul-tenm.gkykp.com/live/sd-1-4655867.m3u8?txSecret=38ff1c05f77c1c8b7213a796c4a53b63&txTime=6B2544D0
+嗨球·印度超 班加罗尔vs东孟加拉 直播9,https://hello.ooo0ooo.top/live/4655867.m3u8
+嗨球·印度超 班加罗尔vs东孟加拉 高清9,https://hello.ooo0ooo.top/play/4655867.m3u8
+嗨球·土甲 马丁1969体育vs萨勒耶尔 原声2,https://pul-tenm.gkykp.com/live/sd-1-4583654.m3u8?txSecret=fbabd8dfa3f379b233fea9dbc9849ad7&txTime=6B2544D0
+嗨球·土甲 马丁1969体育vs萨勒耶尔 直播12,https://hello.ooo0ooo.top/live/4583654.m3u8
+嗨球·阿塞超 卡拉巴克vs卡帕兹PFK 原声3,https://pul-tenm.gkykp.com/live/sd-1-4595588.m3u8?txSecret=0ad5cae10d6b76a18e17d3d74fb042d4&txTime=6B2542F0
