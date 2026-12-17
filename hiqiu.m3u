@@ -1,11 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="hiqiu1" tvg-name="嗨球·NBA 森林狼vs湖人 原声3" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1700678b84ba5a771e76a067027bebb9.png" group-title="嗨球·NBA",嗨球·NBA 森林狼vs湖人 原声3
-https://pul-tenm.gkykp.com/live/hd-en-2-3931822.m3u8?txSecret=3d3301715450948105c47351f007dbaa&txTime=6B24BEC0
-#EXTINF:-1 tvg-id="hiqiu2" tvg-name="嗨球·NBA 森林狼vs湖人 直播9" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1700678b84ba5a771e76a067027bebb9.png" group-title="嗨球·NBA",嗨球·NBA 森林狼vs湖人 直播9
-https://hello.ooo0ooo.top/live/3931822.m3u8
-#EXTINF:-1 tvg-id="hiqiu3" tvg-name="嗨球·NBA 森林狼vs湖人 高清9" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1700678b84ba5a771e76a067027bebb9.png" group-title="嗨球·NBA",嗨球·NBA 森林狼vs湖人 高清9
-https://hello.ooo0ooo.top/play/3931822.m3u8
-#EXTINF:-1 tvg-id="hiqiu4" tvg-name="嗨球·NCAA 俄勒冈大学vs南方大学 原声1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ceaa9601b03242f7bbe6f651987c0904.png" group-title="嗨球·NCAA",嗨球·NCAA 俄勒冈大学vs南方大学 原声1
-https://pul-tenm.gkykp.com/live/sd-2-3953110.m3u8?txSecret=01fb5522f0dbbb3af0db771646bb08d4&txTime=6B24B3F8
-#EXTINF:-1 tvg-id="hiqiu5" tvg-name="嗨球·NCAA 俄勒冈大学vs南方大学 直播1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ceaa9601b03242f7bbe6f651987c0904.png" group-title="嗨球·NCAA",嗨球·NCAA 俄勒冈大学vs南方大学 直播1
-https://hello.ooo0ooo.top/live/3953110.m3u8
+#EXTINF:-1 tvg-id="hiqiu1" tvg-name="嗨球·女足协杯 江苏南京女足vs北京城建女足 直播3" tvg-logo="https://cdn.sportnanoapi.com/football/team/cb8b049f72b583c7f1f99b1d92ea3ce5.png" group-title="嗨球·女足协杯",嗨球·女足协杯 江苏南京女足vs北京城建女足 直播3
+https://hello.ooo0ooo.top/live/4679589.m3u8
+#EXTINF:-1 tvg-id="hiqiu2" tvg-name="嗨球·越青锦U19 人民公安U19vsPVF越南U19 原声3" tvg-logo="https://cdn.sportnanoapi.com/football/team/97f8457d91605025853e7ac854386191.png" group-title="嗨球·越青锦U19",嗨球·越青锦U19 人民公安U19vsPVF越南U19 原声3
+https://pul-tenm.gkykp.com/live/sd-1-4680423.m3u8?txSecret=0b1a4f2122050746cb33835a30988843&txTime=6B24E3C8
+#EXTINF:-1 tvg-id="hiqiu3" tvg-name="嗨球·越青锦U19 人民公安U19vsPVF越南U19 直播4" tvg-logo="https://cdn.sportnanoapi.com/football/team/97f8457d91605025853e7ac854386191.png" group-title="嗨球·越青锦U19",嗨球·越青锦U19 人民公安U19vsPVF越南U19 直播4
+https://hello.ooo0ooo.top/live/4680423.m3u8
