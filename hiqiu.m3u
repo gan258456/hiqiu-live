@@ -1,7 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="hiqiu1" tvg-name="嗨球·NBA 尼克斯vs马刺 原声4" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png" group-title="嗨球·NBA",嗨球·NBA 尼克斯vs马刺 原声4
-https://pul-tenm.gkykp.com/live/hd-en-2-3931248.m3u8?txSecret=39e029278d5d8a848008d580b04bc96e&txTime=6B300F28
-#EXTINF:-1 tvg-id="hiqiu2" tvg-name="嗨球·NBA 尼克斯vs马刺 直播2" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png" group-title="嗨球·NBA",嗨球·NBA 尼克斯vs马刺 直播2
-https://hello.ooo0ooo.top/live/3931248.m3u8
-#EXTINF:-1 tvg-id="hiqiu3" tvg-name="嗨球·NBA 尼克斯vs马刺 高清2" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png" group-title="嗨球·NBA",嗨球·NBA 尼克斯vs马刺 高清2
-https://hello.ooo0ooo.top/play/3931248.m3u8
+#EXTINF:-1 tvg-id="hiqiu1" tvg-name="嗨球·NBA 湖人vs76人 原声2" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png" group-title="嗨球·NBA",嗨球·NBA 湖人vs76人 原声2
+https://pul-tenm.gkykp.com/live/hd-en-2-3931246.m3u8?txSecret=c2cd7151621711b68aa6574579dd9552&txTime=6B304C18
+#EXTINF:-1 tvg-id="hiqiu2" tvg-name="嗨球·NBA 湖人vs76人 直播2" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png" group-title="嗨球·NBA",嗨球·NBA 湖人vs76人 直播2
+https://hello.ooo0ooo.top/live/3931246.m3u8
+#EXTINF:-1 tvg-id="hiqiu3" tvg-name="嗨球·NBA 湖人vs76人 高清2" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png" group-title="嗨球·NBA",嗨球·NBA 湖人vs76人 高清2
+https://hello.ooo0ooo.top/play/3931246.m3u8
