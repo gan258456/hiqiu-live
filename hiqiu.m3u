@@ -1,7 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="hiqiu1" tvg-name="嗨球·NBA 湖人vs76人 原声2" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png" group-title="嗨球·NBA",嗨球·NBA 湖人vs76人 原声2
-https://pul-tenm.gkykp.com/live/hd-en-2-3931246.m3u8?txSecret=c2cd7151621711b68aa6574579dd9552&txTime=6B304C18
-#EXTINF:-1 tvg-id="hiqiu2" tvg-name="嗨球·NBA 湖人vs76人 直播2" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png" group-title="嗨球·NBA",嗨球·NBA 湖人vs76人 直播2
-https://hello.ooo0ooo.top/live/3931246.m3u8
-#EXTINF:-1 tvg-id="hiqiu3" tvg-name="嗨球·NBA 湖人vs76人 高清2" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png" group-title="嗨球·NBA",嗨球·NBA 湖人vs76人 高清2
-https://hello.ooo0ooo.top/play/3931246.m3u8
+#EXTINF:-1 tvg-id="hiqiu1" tvg-name="嗨球·NBA 森林狼vs雷霆 原声1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1700678b84ba5a771e76a067027bebb9.png" group-title="嗨球·NBA",嗨球·NBA 森林狼vs雷霆 原声1
+https://pul-tenm.gkykp.com/live/hd-en-2-3931245.m3u8?txSecret=091b7c903d9759a690c0483c7b141d9a&txTime=6B308188
+#EXTINF:-1 tvg-id="hiqiu2" tvg-name="嗨球·NBA 森林狼vs雷霆 直播1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1700678b84ba5a771e76a067027bebb9.png" group-title="嗨球·NBA",嗨球·NBA 森林狼vs雷霆 直播1
+https://hello.ooo0ooo.top/live/3931245.m3u8
+#EXTINF:-1 tvg-id="hiqiu3" tvg-name="嗨球·NBA 森林狼vs雷霆 高清1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1700678b84ba5a771e76a067027bebb9.png" group-title="嗨球·NBA",嗨球·NBA 森林狼vs雷霆 高清1
+https://hello.ooo0ooo.top/play/3931245.m3u8
