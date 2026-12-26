@@ -1,73 +1,335 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="hiqiu1" tvg-name="嗨球·VTB 海参崴迪纳摩vs叶尼塞 原声17" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/6a08c80b540e8347dc07b59883d0ff24.png" group-title="嗨球·VTB",嗨球·VTB 海参崴迪纳摩vs叶尼塞 原声17
-https://pul-tenm.gkykp.com/live/sd-2-3936439.m3u8?txSecret=33ae59ee7010759d828a49d23c1a6a53&txTime=6B30E128
-#EXTINF:-1 tvg-id="hiqiu2" tvg-name="嗨球·VTB 海参崴迪纳摩vs叶尼塞 直播37" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/6a08c80b540e8347dc07b59883d0ff24.png" group-title="嗨球·VTB",嗨球·VTB 海参崴迪纳摩vs叶尼塞 直播37
-https://hello.ooo0ooo.top/live/3936439.m3u8
-#EXTINF:-1 tvg-id="hiqiu3" tvg-name="嗨球·印尼甲 巴厘联vs帕尔斯巴亚 原声1" tvg-logo="https://cdn.sportnanoapi.com/football/team/09fe2ecf88f68970da755f8655d5da8a.png" group-title="嗨球·印尼甲",嗨球·印尼甲 巴厘联vs帕尔斯巴亚 原声1
-https://pul-tenm.gkykp.com/live/hd-en-1-4614480.m3u8?txSecret=d9edf3cffe05a147487a008d65aef27c&txTime=6B30E128
-#EXTINF:-1 tvg-id="hiqiu4" tvg-name="嗨球·印尼甲 巴厘联vs帕尔斯巴亚 直播3" tvg-logo="https://cdn.sportnanoapi.com/football/team/09fe2ecf88f68970da755f8655d5da8a.png" group-title="嗨球·印尼甲",嗨球·印尼甲 巴厘联vs帕尔斯巴亚 直播3
-https://hello.ooo0ooo.top/live/4614480.m3u8
-#EXTINF:-1 tvg-id="hiqiu5" tvg-name="嗨球·印尼甲 巴厘联vs帕尔斯巴亚 高清3" tvg-logo="https://cdn.sportnanoapi.com/football/team/09fe2ecf88f68970da755f8655d5da8a.png" group-title="嗨球·印尼甲",嗨球·印尼甲 巴厘联vs帕尔斯巴亚 高清3
-https://hello.ooo0ooo.top/play/4614480.m3u8
-#EXTINF:-1 tvg-id="hiqiu6" tvg-name="嗨球·印尼甲 爪哇联vs德瓦 原声9" tvg-logo="https://cdn.sportnanoapi.com/football/team/ea7dbf964cabadda453a005b21ba87b5.png" group-title="嗨球·印尼甲",嗨球·印尼甲 爪哇联vs德瓦 原声9
-https://pul-tenm.gkykp.com/live/hd-en-1-4614481.m3u8?txSecret=b52c0608f265f3c9389bb807aeb4049a&txTime=6B30E128
-#EXTINF:-1 tvg-id="hiqiu7" tvg-name="嗨球·印尼甲 爪哇联vs德瓦 直播4" tvg-logo="https://cdn.sportnanoapi.com/football/team/ea7dbf964cabadda453a005b21ba87b5.png" group-title="嗨球·印尼甲",嗨球·印尼甲 爪哇联vs德瓦 直播4
-https://hello.ooo0ooo.top/live/4614481.m3u8
-#EXTINF:-1 tvg-id="hiqiu8" tvg-name="嗨球·印尼甲 爪哇联vs德瓦 高清4" tvg-logo="https://cdn.sportnanoapi.com/football/team/ea7dbf964cabadda453a005b21ba87b5.png" group-title="嗨球·印尼甲",嗨球·印尼甲 爪哇联vs德瓦 高清4
-https://hello.ooo0ooo.top/play/4614481.m3u8
-#EXTINF:-1 tvg-id="hiqiu9" tvg-name="嗨球·孟加拉联 MFS拉汉马特vs富通FC 原声13" tvg-logo="https://cdn.sportnanoapi.com/football/team/425089fac60d0217667f53cd3fcdcf17.png" group-title="嗨球·孟加拉联",嗨球·孟加拉联 MFS拉汉马特vs富通FC 原声13
-https://pul-tenm.gkykp.com/live/sd-1-4647052.m3u8?txSecret=e17b550c24e845876da0ca3fdfcf9a65&txTime=6B30E128
-#EXTINF:-1 tvg-id="hiqiu10" tvg-name="嗨球·孟加拉联 MFS拉汉马特vs富通FC 直播42" tvg-logo="https://cdn.sportnanoapi.com/football/team/425089fac60d0217667f53cd3fcdcf17.png" group-title="嗨球·孟加拉联",嗨球·孟加拉联 MFS拉汉马特vs富通FC 直播42
-https://hello.ooo0ooo.top/live/4647052.m3u8
-#EXTINF:-1 tvg-id="hiqiu11" tvg-name="嗨球·孟加拉联 MFS拉汉马特vs富通FC 高清42" tvg-logo="https://cdn.sportnanoapi.com/football/team/425089fac60d0217667f53cd3fcdcf17.png" group-title="嗨球·孟加拉联",嗨球·孟加拉联 MFS拉汉马特vs富通FC 高清42
-https://hello.ooo0ooo.top/play/4647052.m3u8
-#EXTINF:-1 tvg-id="hiqiu12" tvg-name="嗨球·孟加拉联 MSPCC城市vs阿巴哈尼 原声11" tvg-logo="https://cdn.sportnanoapi.com/football/team/84a37b8347957f306e9ed8f5dcf67a63.png" group-title="嗨球·孟加拉联",嗨球·孟加拉联 MSPCC城市vs阿巴哈尼 原声11
-https://pul-tenm.gkykp.com/live/sd-1-4647049.m3u8?txSecret=dd441d62c84b7b5749bd7f241c76138e&txTime=6B30E128
-#EXTINF:-1 tvg-id="hiqiu13" tvg-name="嗨球·孟加拉联 MSPCC城市vs阿巴哈尼 直播40" tvg-logo="https://cdn.sportnanoapi.com/football/team/84a37b8347957f306e9ed8f5dcf67a63.png" group-title="嗨球·孟加拉联",嗨球·孟加拉联 MSPCC城市vs阿巴哈尼 直播40
-https://hello.ooo0ooo.top/live/4647049.m3u8
-#EXTINF:-1 tvg-id="hiqiu14" tvg-name="嗨球·孟加拉联 MSPCC城市vs阿巴哈尼 高清40" tvg-logo="https://cdn.sportnanoapi.com/football/team/84a37b8347957f306e9ed8f5dcf67a63.png" group-title="嗨球·孟加拉联",嗨球·孟加拉联 MSPCC城市vs阿巴哈尼 高清40
-https://hello.ooo0ooo.top/play/4647049.m3u8
-#EXTINF:-1 tvg-id="hiqiu15" tvg-name="嗨球·孟加拉联 法基拉普尔年轻人vs兄弟联盟 直播41" tvg-logo="https://cdn.sportnanoapi.com/football/team/522d6e9f4f1887c6c1f661fed1278127.png" group-title="嗨球·孟加拉联",嗨球·孟加拉联 法基拉普尔年轻人vs兄弟联盟 直播41
-https://hello.ooo0ooo.top/live/4647050.m3u8
-#EXTINF:-1 tvg-id="hiqiu16" tvg-name="嗨球·日女甲 新潟天鹅女篮vs三菱电机女篮 原声16" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/687240b540a94c72a6a4b673b3e95ace.jpg" group-title="嗨球·日女甲",嗨球·日女甲 新潟天鹅女篮vs三菱电机女篮 原声16
-https://pul-tenm.gkykp.com/live/sd-2-3964564.m3u8?txSecret=13b2e38073be9e7b34103822036a9705&txTime=6B30E128
-#EXTINF:-1 tvg-id="hiqiu17" tvg-name="嗨球·日女甲 新潟天鹅女篮vs三菱电机女篮 直播36" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/687240b540a94c72a6a4b673b3e95ace.jpg" group-title="嗨球·日女甲",嗨球·日女甲 新潟天鹅女篮vs三菱电机女篮 直播36
-https://hello.ooo0ooo.top/live/3964564.m3u8
-#EXTINF:-1 tvg-id="hiqiu18" tvg-name="嗨球·日女甲 新潟天鹅女篮vs三菱电机女篮 高清36" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/687240b540a94c72a6a4b673b3e95ace.jpg" group-title="嗨球·日女甲",嗨球·日女甲 新潟天鹅女篮vs三菱电机女篮 高清36
-https://hello.ooo0ooo.top/play/3964564.m3u8
-#EXTINF:-1 tvg-id="hiqiu19" tvg-name="嗨球·日篮B1 三河海马vs三远新凤凰 原声7" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1ffaffb3d06bd77e8ced734571675f17.png" group-title="嗨球·日篮B1",嗨球·日篮B1 三河海马vs三远新凤凰 原声7
-https://pul-tenm.gkykp.com/live/hd-en-2-3934356.m3u8?txSecret=20e1ac36fc63f842cab62488e37ddd7d&txTime=6B30E128
-#EXTINF:-1 tvg-id="hiqiu20" tvg-name="嗨球·日篮B1 三河海马vs三远新凤凰 直播33" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1ffaffb3d06bd77e8ced734571675f17.png" group-title="嗨球·日篮B1",嗨球·日篮B1 三河海马vs三远新凤凰 直播33
-https://hello.ooo0ooo.top/live/3934356.m3u8
-#EXTINF:-1 tvg-id="hiqiu21" tvg-name="嗨球·日篮B1 三河海马vs三远新凤凰 高清33" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1ffaffb3d06bd77e8ced734571675f17.png" group-title="嗨球·日篮B1",嗨球·日篮B1 三河海马vs三远新凤凰 高清33
-https://hello.ooo0ooo.top/play/3934356.m3u8
-#EXTINF:-1 tvg-id="hiqiu22" tvg-name="嗨球·日篮B1 东京太阳摇滚vs茨城机器人 原声6" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f0adca5786fc509f395795da48281255.png" group-title="嗨球·日篮B1",嗨球·日篮B1 东京太阳摇滚vs茨城机器人 原声6
-https://pul-tenm.gkykp.com/live/hd-en-2-3934208.m3u8?txSecret=a7dde362f3122c4beaae53e03d3606e6&txTime=6B30E128
-#EXTINF:-1 tvg-id="hiqiu23" tvg-name="嗨球·日篮B1 东京太阳摇滚vs茨城机器人 直播32" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f0adca5786fc509f395795da48281255.png" group-title="嗨球·日篮B1",嗨球·日篮B1 东京太阳摇滚vs茨城机器人 直播32
-https://hello.ooo0ooo.top/live/3934208.m3u8
-#EXTINF:-1 tvg-id="hiqiu24" tvg-name="嗨球·日篮B1 东京太阳摇滚vs茨城机器人 高清32" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f0adca5786fc509f395795da48281255.png" group-title="嗨球·日篮B1",嗨球·日篮B1 东京太阳摇滚vs茨城机器人 高清32
-https://hello.ooo0ooo.top/play/3934208.m3u8
-#EXTINF:-1 tvg-id="hiqiu25" tvg-name="嗨球·日篮B1 川崎雷霆勇者vs千叶喷射机 原声8" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/e8edc9b94b7fd45ec9de586cacb1df6b.png" group-title="嗨球·日篮B1",嗨球·日篮B1 川崎雷霆勇者vs千叶喷射机 原声8
-https://pul-tenm.gkykp.com/live/hd-en-2-3934504.m3u8?txSecret=dd12acce0a78d48fa74759e0a22afa1b&txTime=6B30E128
-#EXTINF:-1 tvg-id="hiqiu26" tvg-name="嗨球·日篮B1 川崎雷霆勇者vs千叶喷射机 直播34" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/e8edc9b94b7fd45ec9de586cacb1df6b.png" group-title="嗨球·日篮B1",嗨球·日篮B1 川崎雷霆勇者vs千叶喷射机 直播34
-https://hello.ooo0ooo.top/live/3934504.m3u8
-#EXTINF:-1 tvg-id="hiqiu27" tvg-name="嗨球·日篮B1 川崎雷霆勇者vs千叶喷射机 高清34" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/e8edc9b94b7fd45ec9de586cacb1df6b.png" group-title="嗨球·日篮B1",嗨球·日篮B1 川崎雷霆勇者vs千叶喷射机 高清34
-https://hello.ooo0ooo.top/play/3934504.m3u8
-#EXTINF:-1 tvg-id="hiqiu28" tvg-name="嗨球·澳NBL 塔斯马尼亚跳伞蚁vs东南墨尔本凤凰 原声10" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5bb229debebf925ddf93351301f54b40.png" group-title="嗨球·澳NBL",嗨球·澳NBL 塔斯马尼亚跳伞蚁vs东南墨尔本凤凰 原声10
-https://pul-tenm.gkykp.com/live/hd-en-2-3925921.m3u8?txSecret=82e9d439c0188f5d488e6000a0383d13&txTime=6B30E128
-#EXTINF:-1 tvg-id="hiqiu29" tvg-name="嗨球·澳NBL 塔斯马尼亚跳伞蚁vs东南墨尔本凤凰 直播35" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5bb229debebf925ddf93351301f54b40.png" group-title="嗨球·澳NBL",嗨球·澳NBL 塔斯马尼亚跳伞蚁vs东南墨尔本凤凰 直播35
-https://hello.ooo0ooo.top/live/3925921.m3u8
-#EXTINF:-1 tvg-id="hiqiu30" tvg-name="嗨球·澳NBL 塔斯马尼亚跳伞蚁vs东南墨尔本凤凰 高清35" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5bb229debebf925ddf93351301f54b40.png" group-title="嗨球·澳NBL",嗨球·澳NBL 塔斯马尼亚跳伞蚁vs东南墨尔本凤凰 高清35
-https://hello.ooo0ooo.top/play/3925921.m3u8
-#EXTINF:-1 tvg-id="hiqiu31" tvg-name="嗨球·澳超 西悉尼流浪者vs纽卡斯尔喷气机 原声15" tvg-logo="https://cdn.sportnanoapi.com/football/team/9054259e823c101ccfe523cd527c2e5b.png" group-title="嗨球·澳超",嗨球·澳超 西悉尼流浪者vs纽卡斯尔喷气机 原声15
-https://pul-tenm.gkykp.com/live/hd-en-1-4590410.m3u8?txSecret=eb18ca4024cdd2b29cad12d7e4d7887f&txTime=6B30E128
-#EXTINF:-1 tvg-id="hiqiu32" tvg-name="嗨球·澳超 西悉尼流浪者vs纽卡斯尔喷气机 直播1" tvg-logo="https://cdn.sportnanoapi.com/football/team/9054259e823c101ccfe523cd527c2e5b.png" group-title="嗨球·澳超",嗨球·澳超 西悉尼流浪者vs纽卡斯尔喷气机 直播1
-https://hello.ooo0ooo.top/live/4590410.m3u8
-#EXTINF:-1 tvg-id="hiqiu33" tvg-name="嗨球·澳超 西悉尼流浪者vs纽卡斯尔喷气机 高清1" tvg-logo="https://cdn.sportnanoapi.com/football/team/9054259e823c101ccfe523cd527c2e5b.png" group-title="嗨球·澳超",嗨球·澳超 西悉尼流浪者vs纽卡斯尔喷气机 高清1
-https://hello.ooo0ooo.top/play/4590410.m3u8
-#EXTINF:-1 tvg-id="hiqiu34" tvg-name="嗨球·土篮超 代尼兹利vs费内巴切 原声5" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1fcd60342b8e79c5b8babc306f3a7337.png" group-title="嗨球·土篮超",嗨球·土篮超 代尼兹利vs费内巴切 原声5
-https://pul-tenm.gkykp.com/live/sd-2-3929934.m3u8?txSecret=a36f6db84528970c26ff12f59fdaccd4&txTime=6B30E128
-#EXTINF:-1 tvg-id="hiqiu35" tvg-name="嗨球·土篮超 代尼兹利vs费内巴切 直播38" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1fcd60342b8e79c5b8babc306f3a7337.png" group-title="嗨球·土篮超",嗨球·土篮超 代尼兹利vs费内巴切 直播38
-https://hello.ooo0ooo.top/live/3929934.m3u8
-#EXTINF:-1 tvg-id="hiqiu36" tvg-name="嗨球·日女甲 东京羽田酷猫女篮vs阿兰马雷秋田女篮 直播39" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/7be43a07bf4cf8d560e67639138d828a.png" group-title="嗨球·日女甲",嗨球·日女甲 东京羽田酷猫女篮vs阿兰马雷秋田女篮 直播39
-https://hello.ooo0ooo.top/live/3964566.m3u8
+#EXTINF:-1 tvg-id="hiqiu1" tvg-name="嗨球·以杯 海法马卡比vs拉那那工人 原声24" tvg-logo="https://cdn.sportnanoapi.com/football/team/3c4ff31dfe38cb365d0e9dec69bc262e.png" group-title="嗨球·以杯",嗨球·以杯 海法马卡比vs拉那那工人 原声24
+https://pul-tenm.gkykp.com/live/sd-1-4673682.m3u8?txSecret=5e34131964515696e9a9386a3195e2a2&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu2" tvg-name="嗨球·以杯 海法马卡比vs拉那那工人 直播44" tvg-logo="https://cdn.sportnanoapi.com/football/team/3c4ff31dfe38cb365d0e9dec69bc262e.png" group-title="嗨球·以杯",嗨球·以杯 海法马卡比vs拉那那工人 直播44
+https://hello.ooo0ooo.top/live/4673682.m3u8
+#EXTINF:-1 tvg-id="hiqiu3" tvg-name="嗨球·以杯 海法马卡比vs拉那那工人 高清44" tvg-logo="https://cdn.sportnanoapi.com/football/team/3c4ff31dfe38cb365d0e9dec69bc262e.png" group-title="嗨球·以杯",嗨球·以杯 海法马卡比vs拉那那工人 高清44
+https://hello.ooo0ooo.top/play/4673682.m3u8
+#EXTINF:-1 tvg-id="hiqiu4" tvg-name="嗨球·伊拉超 纽罗兹vs卡克 原声25" tvg-logo="https://cdn.sportnanoapi.com/football/team/6f91701f884b7dca335d35a1700988ba.png" group-title="嗨球·伊拉超",嗨球·伊拉超 纽罗兹vs卡克 原声25
+https://pul-tenm.gkykp.com/live/sd-1-4626230.m3u8?txSecret=95f87a5859fe70c9a223d8779f670099&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu5" tvg-name="嗨球·伊拉超 纽罗兹vs卡克 直播45" tvg-logo="https://cdn.sportnanoapi.com/football/team/6f91701f884b7dca335d35a1700988ba.png" group-title="嗨球·伊拉超",嗨球·伊拉超 纽罗兹vs卡克 直播45
+https://hello.ooo0ooo.top/live/4626230.m3u8
+#EXTINF:-1 tvg-id="hiqiu6" tvg-name="嗨球·卡塔杯 北部区体育vs沃克拉 原声26" tvg-logo="https://cdn.sportnanoapi.com/football/team/af47207f36a49c89502312138e54f6a7.png" group-title="嗨球·卡塔杯",嗨球·卡塔杯 北部区体育vs沃克拉 原声26
+https://pul-tenm.gkykp.com/live/sd-1-4649246.m3u8?txSecret=1f1a40f5a1235237dbf6afa6fa0a0588&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu7" tvg-name="嗨球·卡塔杯 北部区体育vs沃克拉 直播78" tvg-logo="https://cdn.sportnanoapi.com/football/team/af47207f36a49c89502312138e54f6a7.png" group-title="嗨球·卡塔杯",嗨球·卡塔杯 北部区体育vs沃克拉 直播78
+https://hello.ooo0ooo.top/live/4649246.m3u8
+#EXTINF:-1 tvg-id="hiqiu8" tvg-name="嗨球·卡塔杯 北部区体育vs沃克拉 高清78" tvg-logo="https://cdn.sportnanoapi.com/football/team/af47207f36a49c89502312138e54f6a7.png" group-title="嗨球·卡塔杯",嗨球·卡塔杯 北部区体育vs沃克拉 高清78
+https://hello.ooo0ooo.top/play/4649246.m3u8
+#EXTINF:-1 tvg-id="hiqiu9" tvg-name="嗨球·土篮超 贝西克塔斯vs科尔菲兹 原声40" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/94dada68497d1016c38eb742c5040164.png" group-title="嗨球·土篮超",嗨球·土篮超 贝西克塔斯vs科尔菲兹 原声40
+https://pul-tenm.gkykp.com/live/sd-2-3929903.m3u8?txSecret=d583fd3c7b0dc92de014c6d1943e2346&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu10" tvg-name="嗨球·土篮超 贝西克塔斯vs科尔菲兹 直播55" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/94dada68497d1016c38eb742c5040164.png" group-title="嗨球·土篮超",嗨球·土篮超 贝西克塔斯vs科尔菲兹 直播55
+https://hello.ooo0ooo.top/live/3929903.m3u8
+#EXTINF:-1 tvg-id="hiqiu11" tvg-name="嗨球·土篮超 贝西克塔斯vs科尔菲兹 高清55" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/94dada68497d1016c38eb742c5040164.png" group-title="嗨球·土篮超",嗨球·土篮超 贝西克塔斯vs科尔菲兹 高清55
+https://hello.ooo0ooo.top/play/3929903.m3u8
+#EXTINF:-1 tvg-id="hiqiu12" tvg-name="嗨球·巴林超 玛基亚vs东里法 原声53" tvg-logo="https://cdn.sportnanoapi.com/football/team/6602cc46045f8575bf620823f92ddadf.png" group-title="嗨球·巴林超",嗨球·巴林超 玛基亚vs东里法 原声53
+https://pul-tenm.gkykp.com/live/sd-1-4674147.m3u8?txSecret=4ff4940d096b1d253dfadfda7579c52f&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu13" tvg-name="嗨球·巴林超 玛基亚vs东里法 直播70" tvg-logo="https://cdn.sportnanoapi.com/football/team/6602cc46045f8575bf620823f92ddadf.png" group-title="嗨球·巴林超",嗨球·巴林超 玛基亚vs东里法 直播70
+https://hello.ooo0ooo.top/live/4674147.m3u8
+#EXTINF:-1 tvg-id="hiqiu14" tvg-name="嗨球·巴林超 玛基亚vs东里法 高清70" tvg-logo="https://cdn.sportnanoapi.com/football/team/6602cc46045f8575bf620823f92ddadf.png" group-title="嗨球·巴林超",嗨球·巴林超 玛基亚vs东里法 高清70
+https://hello.ooo0ooo.top/play/4674147.m3u8
+#EXTINF:-1 tvg-id="hiqiu15" tvg-name="嗨球·巴林超 麦纳麦国民vs阿尔里法 原声52" tvg-logo="https://cdn.sportnanoapi.com/football/team/7d6279804ab2245ce320cdd5e6101213.png" group-title="嗨球·巴林超",嗨球·巴林超 麦纳麦国民vs阿尔里法 原声52
+https://pul-tenm.gkykp.com/live/sd-1-4674146.m3u8?txSecret=7b757115d7f376e4ee36697372dfdcca&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu16" tvg-name="嗨球·巴林超 麦纳麦国民vs阿尔里法 直播69" tvg-logo="https://cdn.sportnanoapi.com/football/team/7d6279804ab2245ce320cdd5e6101213.png" group-title="嗨球·巴林超",嗨球·巴林超 麦纳麦国民vs阿尔里法 直播69
+https://hello.ooo0ooo.top/live/4674146.m3u8
+#EXTINF:-1 tvg-id="hiqiu17" tvg-name="嗨球·巴林超 麦纳麦国民vs阿尔里法 高清69" tvg-logo="https://cdn.sportnanoapi.com/football/team/7d6279804ab2245ce320cdd5e6101213.png" group-title="嗨球·巴林超",嗨球·巴林超 麦纳麦国民vs阿尔里法 高清69
+https://hello.ooo0ooo.top/play/4674146.m3u8
+#EXTINF:-1 tvg-id="hiqiu18" tvg-name="嗨球·德篮甲 乌尔姆兰蒂奥帕姆vs特里尔 原声17" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5b8eb8cbf5c74c6e1974f94602b74ace.png" group-title="嗨球·德篮甲",嗨球·德篮甲 乌尔姆兰蒂奥帕姆vs特里尔 原声17
+https://pul-tenm.gkykp.com/live/sd-2-3936232.m3u8?txSecret=d2a7f380641799eb4e3df6ffea6f398a&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu19" tvg-name="嗨球·德篮甲 乌尔姆兰蒂奥帕姆vs特里尔 直播5" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5b8eb8cbf5c74c6e1974f94602b74ace.png" group-title="嗨球·德篮甲",嗨球·德篮甲 乌尔姆兰蒂奥帕姆vs特里尔 直播5
+https://hello.ooo0ooo.top/live/3936232.m3u8
+#EXTINF:-1 tvg-id="hiqiu20" tvg-name="嗨球·德篮甲 乌尔姆兰蒂奥帕姆vs特里尔 高清5" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5b8eb8cbf5c74c6e1974f94602b74ace.png" group-title="嗨球·德篮甲",嗨球·德篮甲 乌尔姆兰蒂奥帕姆vs特里尔 高清5
+https://hello.ooo0ooo.top/play/3936232.m3u8
+#EXTINF:-1 tvg-id="hiqiu21" tvg-name="嗨球·德篮甲 罗斯托克vs布伦瑞克 原声5" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/dc5a6be9b12820605cb1c3d6da4d2e1c.png" group-title="嗨球·德篮甲",嗨球·德篮甲 罗斯托克vs布伦瑞克 原声5
+https://pul-tenm.gkykp.com/live/sd-2-3936326.m3u8?txSecret=7b771b1f561a2cd6816d64036e6d12ec&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu22" tvg-name="嗨球·德篮甲 罗斯托克vs布伦瑞克 直播54" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/dc5a6be9b12820605cb1c3d6da4d2e1c.png" group-title="嗨球·德篮甲",嗨球·德篮甲 罗斯托克vs布伦瑞克 直播54
+https://hello.ooo0ooo.top/live/3936326.m3u8
+#EXTINF:-1 tvg-id="hiqiu23" tvg-name="嗨球·德篮甲 罗斯托克vs布伦瑞克 高清54" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/dc5a6be9b12820605cb1c3d6da4d2e1c.png" group-title="嗨球·德篮甲",嗨球·德篮甲 罗斯托克vs布伦瑞克 高清54
+https://hello.ooo0ooo.top/play/3936326.m3u8
+#EXTINF:-1 tvg-id="hiqiu24" tvg-name="嗨球·摩洛超 托加联合vs兹马姆拉 原声6" tvg-logo="https://cdn.sportnanoapi.com/football/team/01d255de45c5cd372b12b94025e7b770.png" group-title="嗨球·摩洛超",嗨球·摩洛超 托加联合vs兹马姆拉 原声6
+https://pul-tenm.gkykp.com/live/sd-1-4632919.m3u8?txSecret=1ee6ca5936ff8b6ae6ad97c5f9d27ecc&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu25" tvg-name="嗨球·摩洛超 托加联合vs兹马姆拉 直播6" tvg-logo="https://cdn.sportnanoapi.com/football/team/01d255de45c5cd372b12b94025e7b770.png" group-title="嗨球·摩洛超",嗨球·摩洛超 托加联合vs兹马姆拉 直播6
+https://hello.ooo0ooo.top/live/4632919.m3u8
+#EXTINF:-1 tvg-id="hiqiu26" tvg-name="嗨球·摩洛超 托加联合vs兹马姆拉 高清6" tvg-logo="https://cdn.sportnanoapi.com/football/team/01d255de45c5cd372b12b94025e7b770.png" group-title="嗨球·摩洛超",嗨球·摩洛超 托加联合vs兹马姆拉 高清6
+https://hello.ooo0ooo.top/play/4632919.m3u8
+#EXTINF:-1 tvg-id="hiqiu27" tvg-name="嗨球·比甲 科特赖克vs色格拉布鲁日 原声9" tvg-logo="https://cdn.sportnanoapi.com/football/team/2bf79e7efd876266b055f68c318ef7ec.png" group-title="嗨球·比甲",嗨球·比甲 科特赖克vs色格拉布鲁日 原声9
+https://pul-tenm.gkykp.com/live/sd-1-4558977.m3u8?txSecret=61b87face04dcc53bff4107485d2bdc9&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu28" tvg-name="嗨球·比甲 科特赖克vs色格拉布鲁日 直播37" tvg-logo="https://cdn.sportnanoapi.com/football/team/2bf79e7efd876266b055f68c318ef7ec.png" group-title="嗨球·比甲",嗨球·比甲 科特赖克vs色格拉布鲁日 直播37
+https://hello.ooo0ooo.top/live/4558977.m3u8
+#EXTINF:-1 tvg-id="hiqiu29" tvg-name="嗨球·比甲 科特赖克vs色格拉布鲁日 高清37" tvg-logo="https://cdn.sportnanoapi.com/football/team/2bf79e7efd876266b055f68c318ef7ec.png" group-title="嗨球·比甲",嗨球·比甲 科特赖克vs色格拉布鲁日 高清37
+https://hello.ooo0ooo.top/play/4558977.m3u8
+#EXTINF:-1 tvg-id="hiqiu30" tvg-name="嗨球·约超联 阿尔费萨里安曼vs巴卡 原声54" tvg-logo="https://cdn.sportnanoapi.com/football/team/d73fc6a782904bb6819be4e0e86e8a55.png" group-title="嗨球·约超联",嗨球·约超联 阿尔费萨里安曼vs巴卡 原声54
+https://pul-tenm.gkykp.com/live/sd-1-4674166.m3u8?txSecret=730b59d3997460e9491199b88b3428bf&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu31" tvg-name="嗨球·约超联 阿尔费萨里安曼vs巴卡 直播71" tvg-logo="https://cdn.sportnanoapi.com/football/team/d73fc6a782904bb6819be4e0e86e8a55.png" group-title="嗨球·约超联",嗨球·约超联 阿尔费萨里安曼vs巴卡 直播71
+https://hello.ooo0ooo.top/live/4674166.m3u8
+#EXTINF:-1 tvg-id="hiqiu32" tvg-name="嗨球·约超联 阿尔费萨里安曼vs巴卡 高清71" tvg-logo="https://cdn.sportnanoapi.com/football/team/d73fc6a782904bb6819be4e0e86e8a55.png" group-title="嗨球·约超联",嗨球·约超联 阿尔费萨里安曼vs巴卡 高清71
+https://hello.ooo0ooo.top/play/4674166.m3u8
+#EXTINF:-1 tvg-id="hiqiu33" tvg-name="嗨球·苏冠 利文斯顿vs斯坦豪斯摩尔 原声37" tvg-logo="https://cdn.sportnanoapi.com/football/team/7891830ea55446bdab1cc9d1f5202b05.png" group-title="嗨球·苏冠",嗨球·苏冠 利文斯顿vs斯坦豪斯摩尔 原声37
+https://pul-tenm.gkykp.com/live/sd-1-4557852.m3u8?txSecret=2c3bc012cd59e0be9d41d27493a3f7e5&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu34" tvg-name="嗨球·苏冠 利文斯顿vs斯坦豪斯摩尔 直播22" tvg-logo="https://cdn.sportnanoapi.com/football/team/7891830ea55446bdab1cc9d1f5202b05.png" group-title="嗨球·苏冠",嗨球·苏冠 利文斯顿vs斯坦豪斯摩尔 直播22
+https://hello.ooo0ooo.top/live/4557852.m3u8
+#EXTINF:-1 tvg-id="hiqiu35" tvg-name="嗨球·苏冠 利文斯顿vs斯坦豪斯摩尔 高清22" tvg-logo="https://cdn.sportnanoapi.com/football/team/7891830ea55446bdab1cc9d1f5202b05.png" group-title="嗨球·苏冠",嗨球·苏冠 利文斯顿vs斯坦豪斯摩尔 高清22
+https://hello.ooo0ooo.top/play/4557852.m3u8
+#EXTINF:-1 tvg-id="hiqiu36" tvg-name="嗨球·苏冠 帕尔蒂克vs女王公园 原声38" tvg-logo="https://cdn.sportnanoapi.com/football/team/e9cc8905877622c4a5e94905567fd889.png" group-title="嗨球·苏冠",嗨球·苏冠 帕尔蒂克vs女王公园 原声38
+https://pul-tenm.gkykp.com/live/sd-1-4557853.m3u8?txSecret=17a41a0dbaa7bb4f32a763cb16b9946b&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu37" tvg-name="嗨球·苏冠 帕尔蒂克vs女王公园 直播23" tvg-logo="https://cdn.sportnanoapi.com/football/team/e9cc8905877622c4a5e94905567fd889.png" group-title="嗨球·苏冠",嗨球·苏冠 帕尔蒂克vs女王公园 直播23
+https://hello.ooo0ooo.top/live/4557853.m3u8
+#EXTINF:-1 tvg-id="hiqiu38" tvg-name="嗨球·苏冠 帕尔蒂克vs女王公园 高清23" tvg-logo="https://cdn.sportnanoapi.com/football/team/e9cc8905877622c4a5e94905567fd889.png" group-title="嗨球·苏冠",嗨球·苏冠 帕尔蒂克vs女王公园 高清23
+https://hello.ooo0ooo.top/play/4557853.m3u8
+#EXTINF:-1 tvg-id="hiqiu39" tvg-name="嗨球·苏冠 邓弗姆林vs拉茨流浪者 原声36" tvg-logo="https://cdn.sportnanoapi.com/football/team/2bd3fff44d7c0536af4892e716c12b35.png" group-title="嗨球·苏冠",嗨球·苏冠 邓弗姆林vs拉茨流浪者 原声36
+https://pul-tenm.gkykp.com/live/sd-1-4557851.m3u8?txSecret=806febb4585764767603e04ab2fdf9c8&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu40" tvg-name="嗨球·苏冠 邓弗姆林vs拉茨流浪者 直播2" tvg-logo="https://cdn.sportnanoapi.com/football/team/2bd3fff44d7c0536af4892e716c12b35.png" group-title="嗨球·苏冠",嗨球·苏冠 邓弗姆林vs拉茨流浪者 直播2
+https://hello.ooo0ooo.top/live/4557851.m3u8
+#EXTINF:-1 tvg-id="hiqiu41" tvg-name="嗨球·苏冠 邓弗姆林vs拉茨流浪者 高清2" tvg-logo="https://cdn.sportnanoapi.com/football/team/2bd3fff44d7c0536af4892e716c12b35.png" group-title="嗨球·苏冠",嗨球·苏冠 邓弗姆林vs拉茨流浪者 高清2
+https://hello.ooo0ooo.top/play/4557851.m3u8
+#EXTINF:-1 tvg-id="hiqiu42" tvg-name="嗨球·苏超 凯尔特人vs马瑟韦尔 原声21" tvg-logo="https://cdn.sportnanoapi.com/football/team/4952d00987ef86afeda3204d66ac3fd6.png" group-title="嗨球·苏超",嗨球·苏超 凯尔特人vs马瑟韦尔 原声21
+https://pul-tenm.gkykp.com/live/sd-1-4557668.m3u8?txSecret=4c75e6129493cb675ebccde4dd4998b8&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu43" tvg-name="嗨球·苏超 凯尔特人vs马瑟韦尔 直播26" tvg-logo="https://cdn.sportnanoapi.com/football/team/4952d00987ef86afeda3204d66ac3fd6.png" group-title="嗨球·苏超",嗨球·苏超 凯尔特人vs马瑟韦尔 直播26
+https://hello.ooo0ooo.top/live/4557668.m3u8
+#EXTINF:-1 tvg-id="hiqiu44" tvg-name="嗨球·苏超 凯尔特人vs马瑟韦尔 高清26" tvg-logo="https://cdn.sportnanoapi.com/football/team/4952d00987ef86afeda3204d66ac3fd6.png" group-title="嗨球·苏超",嗨球·苏超 凯尔特人vs马瑟韦尔 高清26
+https://hello.ooo0ooo.top/play/4557668.m3u8
+#EXTINF:-1 tvg-id="hiqiu45" tvg-name="嗨球·苏超 圣约翰斯通vs阿伯丁 原声35" tvg-logo="https://cdn.sportnanoapi.com/football/team/3103443ceef99c41b14ecbbb31f14261.png" group-title="嗨球·苏超",嗨球·苏超 圣约翰斯通vs阿伯丁 原声35
+https://pul-tenm.gkykp.com/live/sd-1-4557673.m3u8?txSecret=ff4a28cf7812ad5f5e4c09cc14fa0c4a&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu46" tvg-name="嗨球·苏超 圣约翰斯通vs阿伯丁 直播1" tvg-logo="https://cdn.sportnanoapi.com/football/team/3103443ceef99c41b14ecbbb31f14261.png" group-title="嗨球·苏超",嗨球·苏超 圣约翰斯通vs阿伯丁 直播1
+https://hello.ooo0ooo.top/live/4557673.m3u8
+#EXTINF:-1 tvg-id="hiqiu47" tvg-name="嗨球·苏超 圣约翰斯通vs阿伯丁 高清1" tvg-logo="https://cdn.sportnanoapi.com/football/team/3103443ceef99c41b14ecbbb31f14261.png" group-title="嗨球·苏超",嗨球·苏超 圣约翰斯通vs阿伯丁 高清1
+https://hello.ooo0ooo.top/play/4557673.m3u8
+#EXTINF:-1 tvg-id="hiqiu48" tvg-name="嗨球·苏超 福尔柯克vs邓迪联 原声34" tvg-logo="https://cdn.sportnanoapi.com/football/team/c4376b3f6ae5bf9e6da7c07bcec8a33d.png" group-title="嗨球·苏超",嗨球·苏超 福尔柯克vs邓迪联 原声34
+https://pul-tenm.gkykp.com/live/sd-1-4557670.m3u8?txSecret=5afc641856bc5bd7bf557352441001ed&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu49" tvg-name="嗨球·苏超 福尔柯克vs邓迪联 直播24" tvg-logo="https://cdn.sportnanoapi.com/football/team/c4376b3f6ae5bf9e6da7c07bcec8a33d.png" group-title="嗨球·苏超",嗨球·苏超 福尔柯克vs邓迪联 直播24
+https://hello.ooo0ooo.top/live/4557670.m3u8
+#EXTINF:-1 tvg-id="hiqiu50" tvg-name="嗨球·苏超 福尔柯克vs邓迪联 高清24" tvg-logo="https://cdn.sportnanoapi.com/football/team/c4376b3f6ae5bf9e6da7c07bcec8a33d.png" group-title="嗨球·苏超",嗨球·苏超 福尔柯克vs邓迪联 高清24
+https://hello.ooo0ooo.top/play/4557670.m3u8
+#EXTINF:-1 tvg-id="hiqiu51" tvg-name="嗨球·苏超 邓迪FCvs圣米伦 原声33" tvg-logo="https://cdn.sportnanoapi.com/football/team/6994da8ab5314d8eb94d068135385902.png" group-title="嗨球·苏超",嗨球·苏超 邓迪FCvs圣米伦 原声33
+https://pul-tenm.gkykp.com/live/sd-1-4557669.m3u8?txSecret=285ad1ba06748b0466f24394f39042bd&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu52" tvg-name="嗨球·苏超 邓迪FCvs圣米伦 直播25" tvg-logo="https://cdn.sportnanoapi.com/football/team/6994da8ab5314d8eb94d068135385902.png" group-title="嗨球·苏超",嗨球·苏超 邓迪FCvs圣米伦 直播25
+https://hello.ooo0ooo.top/live/4557669.m3u8
+#EXTINF:-1 tvg-id="hiqiu53" tvg-name="嗨球·苏超 邓迪FCvs圣米伦 高清25" tvg-logo="https://cdn.sportnanoapi.com/football/team/6994da8ab5314d8eb94d068135385902.png" group-title="嗨球·苏超",嗨球·苏超 邓迪FCvs圣米伦 高清25
+https://hello.ooo0ooo.top/play/4557669.m3u8
+#EXTINF:-1 tvg-id="hiqiu54" tvg-name="嗨球·英乙 什鲁斯伯里vs斯文登 原声58" tvg-logo="https://cdn.sportnanoapi.com/football/team/c55b68a513f876c004a2e5decf54e751.png" group-title="嗨球·英乙",嗨球·英乙 什鲁斯伯里vs斯文登 原声58
+https://pul-tenm.gkykp.com/live/sd-1-4563193.m3u8?txSecret=e6e185c59e68a7e0441de7a33eb7a042&txTime=6B313600
+#EXTINF:-1 tvg-id="hiqiu55" tvg-name="嗨球·英乙 什鲁斯伯里vs斯文登 直播48" tvg-logo="https://cdn.sportnanoapi.com/football/team/c55b68a513f876c004a2e5decf54e751.png" group-title="嗨球·英乙",嗨球·英乙 什鲁斯伯里vs斯文登 直播48
+https://hello.ooo0ooo.top/live/4563193.m3u8
+#EXTINF:-1 tvg-id="hiqiu56" tvg-name="嗨球·英乙 什鲁斯伯里vs斯文登 高清48" tvg-logo="https://cdn.sportnanoapi.com/football/team/c55b68a513f876c004a2e5decf54e751.png" group-title="嗨球·英乙",嗨球·英乙 什鲁斯伯里vs斯文登 高清48
+https://hello.ooo0ooo.top/play/4563193.m3u8
+#EXTINF:-1 tvg-id="hiqiu57" tvg-name="嗨球·英乙 克劳利vs吉林汉姆 原声57" tvg-logo="https://cdn.sportnanoapi.com/football/team/b1488fe747a36c10eef6513b9b14bd70.png" group-title="嗨球·英乙",嗨球·英乙 克劳利vs吉林汉姆 原声57
+https://pul-tenm.gkykp.com/live/sd-1-4563188.m3u8?txSecret=3fdceb3425fdeecf4c37a98d71c62157&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu58" tvg-name="嗨球·英乙 克劳利vs吉林汉姆 直播47" tvg-logo="https://cdn.sportnanoapi.com/football/team/b1488fe747a36c10eef6513b9b14bd70.png" group-title="嗨球·英乙",嗨球·英乙 克劳利vs吉林汉姆 直播47
+https://hello.ooo0ooo.top/live/4563188.m3u8
+#EXTINF:-1 tvg-id="hiqiu59" tvg-name="嗨球·英乙 克劳利vs吉林汉姆 高清47" tvg-logo="https://cdn.sportnanoapi.com/football/team/b1488fe747a36c10eef6513b9b14bd70.png" group-title="嗨球·英乙",嗨球·英乙 克劳利vs吉林汉姆 高清47
+https://hello.ooo0ooo.top/play/4563188.m3u8
+#EXTINF:-1 tvg-id="hiqiu60" tvg-name="嗨球·英乙 切尔滕汉姆vs维尔港 原声55" tvg-logo="https://cdn.sportnanoapi.com/football/team/1de21b1756afced16a85062dea0b47bd.png" group-title="嗨球·英乙",嗨球·英乙 切尔滕汉姆vs维尔港 原声55
+https://pul-tenm.gkykp.com/live/sd-1-4563186.m3u8?txSecret=fe474e1cac293008214148a85553cea7&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu61" tvg-name="嗨球·英乙 切尔滕汉姆vs维尔港 直播17" tvg-logo="https://cdn.sportnanoapi.com/football/team/1de21b1756afced16a85062dea0b47bd.png" group-title="嗨球·英乙",嗨球·英乙 切尔滕汉姆vs维尔港 直播17
+https://hello.ooo0ooo.top/live/4563186.m3u8
+#EXTINF:-1 tvg-id="hiqiu62" tvg-name="嗨球·英乙 切尔滕汉姆vs维尔港 高清17" tvg-logo="https://cdn.sportnanoapi.com/football/team/1de21b1756afced16a85062dea0b47bd.png" group-title="嗨球·英乙",嗨球·英乙 切尔滕汉姆vs维尔港 高清17
+https://hello.ooo0ooo.top/play/4563186.m3u8
+#EXTINF:-1 tvg-id="hiqiu63" tvg-name="嗨球·英乙 切斯特菲尔德vs北安普顿 原声56" tvg-logo="https://cdn.sportnanoapi.com/football/team/3dfd5be952e54855a0d75240d92df7f9.png" group-title="嗨球·英乙",嗨球·英乙 切斯特菲尔德vs北安普顿 原声56
+https://pul-tenm.gkykp.com/live/sd-1-4563187.m3u8?txSecret=e6a280689201e34d72ce2e5ac4552735&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu64" tvg-name="嗨球·英乙 切斯特菲尔德vs北安普顿 直播46" tvg-logo="https://cdn.sportnanoapi.com/football/team/3dfd5be952e54855a0d75240d92df7f9.png" group-title="嗨球·英乙",嗨球·英乙 切斯特菲尔德vs北安普顿 直播46
+https://hello.ooo0ooo.top/live/4563187.m3u8
+#EXTINF:-1 tvg-id="hiqiu65" tvg-name="嗨球·英乙 切斯特菲尔德vs北安普顿 高清46" tvg-logo="https://cdn.sportnanoapi.com/football/team/3dfd5be952e54855a0d75240d92df7f9.png" group-title="嗨球·英乙",嗨球·英乙 切斯特菲尔德vs北安普顿 高清46
+https://hello.ooo0ooo.top/play/4563187.m3u8
+#EXTINF:-1 tvg-id="hiqiu66" tvg-name="嗨球·英乙 埃克塞特城vs纽波特郡 原声59" tvg-logo="https://cdn.sportnanoapi.com/football/team/07db6f1dba3d654b70fdd3c76796edea.png" group-title="嗨球·英乙",嗨球·英乙 埃克塞特城vs纽波特郡 原声59
+https://pul-tenm.gkykp.com/live/sd-1-4563195.m3u8?txSecret=1585552dd16b864a957a4ec16372bd2b&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu67" tvg-name="嗨球·英乙 埃克塞特城vs纽波特郡 直播49" tvg-logo="https://cdn.sportnanoapi.com/football/team/07db6f1dba3d654b70fdd3c76796edea.png" group-title="嗨球·英乙",嗨球·英乙 埃克塞特城vs纽波特郡 直播49
+https://hello.ooo0ooo.top/live/4563195.m3u8
+#EXTINF:-1 tvg-id="hiqiu68" tvg-name="嗨球·英乙 埃克塞特城vs纽波特郡 高清49" tvg-logo="https://cdn.sportnanoapi.com/football/team/07db6f1dba3d654b70fdd3c76796edea.png" group-title="嗨球·英乙",嗨球·英乙 埃克塞特城vs纽波特郡 高清49
+https://hello.ooo0ooo.top/play/4563195.m3u8
+#EXTINF:-1 tvg-id="hiqiu69" tvg-name="嗨球·英乙 奥尔德姆vs约克城 原声61" tvg-logo="https://cdn.sportnanoapi.com/football/team/3e3d51bd7742ccb832d2b841d4564907.png" group-title="嗨球·英乙",嗨球·英乙 奥尔德姆vs约克城 原声61
+https://pul-tenm.gkykp.com/live/sd-1-4563190.m3u8?txSecret=f5c30383c3c3fc4d1068688054831664&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu70" tvg-name="嗨球·英乙 奥尔德姆vs约克城 直播74" tvg-logo="https://cdn.sportnanoapi.com/football/team/3e3d51bd7742ccb832d2b841d4564907.png" group-title="嗨球·英乙",嗨球·英乙 奥尔德姆vs约克城 直播74
+https://hello.ooo0ooo.top/live/4563190.m3u8
+#EXTINF:-1 tvg-id="hiqiu71" tvg-name="嗨球·英乙 奥尔德姆vs约克城 高清74" tvg-logo="https://cdn.sportnanoapi.com/football/team/3e3d51bd7742ccb832d2b841d4564907.png" group-title="嗨球·英乙",嗨球·英乙 奥尔德姆vs约克城 高清74
+https://hello.ooo0ooo.top/play/4563190.m3u8
+#EXTINF:-1 tvg-id="hiqiu72" tvg-name="嗨球·英乙 巴尼特vs科尔切斯特联 原声60" tvg-logo="https://cdn.sportnanoapi.com/football/team/0d83e6e69804fe60f20e89b5c74605b7.png" group-title="嗨球·英乙",嗨球·英乙 巴尼特vs科尔切斯特联 原声60
+https://pul-tenm.gkykp.com/live/sd-1-4563184.m3u8?txSecret=a1c12766cc69dbb1be0bea909f9dda69&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu73" tvg-name="嗨球·英乙 巴尼特vs科尔切斯特联 直播73" tvg-logo="https://cdn.sportnanoapi.com/football/team/0d83e6e69804fe60f20e89b5c74605b7.png" group-title="嗨球·英乙",嗨球·英乙 巴尼特vs科尔切斯特联 直播73
+https://hello.ooo0ooo.top/live/4563184.m3u8
+#EXTINF:-1 tvg-id="hiqiu74" tvg-name="嗨球·英乙 巴尼特vs科尔切斯特联 高清73" tvg-logo="https://cdn.sportnanoapi.com/football/team/0d83e6e69804fe60f20e89b5c74605b7.png" group-title="嗨球·英乙",嗨球·英乙 巴尼特vs科尔切斯特联 高清73
+https://hello.ooo0ooo.top/play/4563184.m3u8
+#EXTINF:-1 tvg-id="hiqiu75" tvg-name="嗨球·英乙 布里斯托流浪vs沃尔索尔 原声22" tvg-logo="https://cdn.sportnanoapi.com/football/team/d9e76862e903af639d2f3e506424c06e.png" group-title="嗨球·英乙",嗨球·英乙 布里斯托流浪vs沃尔索尔 原声22
+https://pul-tenm.gkykp.com/live/sd-1-4563185.m3u8?txSecret=cc11260807299c9f5ef780f696f633a7&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu76" tvg-name="嗨球·英乙 布里斯托流浪vs沃尔索尔 直播18" tvg-logo="https://cdn.sportnanoapi.com/football/team/d9e76862e903af639d2f3e506424c06e.png" group-title="嗨球·英乙",嗨球·英乙 布里斯托流浪vs沃尔索尔 直播18
+https://hello.ooo0ooo.top/live/4563185.m3u8
+#EXTINF:-1 tvg-id="hiqiu77" tvg-name="嗨球·英乙 布里斯托流浪vs沃尔索尔 高清18" tvg-logo="https://cdn.sportnanoapi.com/football/team/d9e76862e903af639d2f3e506424c06e.png" group-title="嗨球·英乙",嗨球·英乙 布里斯托流浪vs沃尔索尔 高清18
+https://hello.ooo0ooo.top/play/4563185.m3u8
+#EXTINF:-1 tvg-id="hiqiu78" tvg-name="嗨球·英乙 弗利特伍德vs克鲁 原声23" tvg-logo="https://cdn.sportnanoapi.com/football/team/e9e4ef61f8774c7df9bcfc7a4cc32a08.png" group-title="嗨球·英乙",嗨球·英乙 弗利特伍德vs克鲁 原声23
+https://pul-tenm.gkykp.com/live/sd-1-4563189.m3u8?txSecret=4e3b61b7927b471d95ea4ec2b31c4493&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu79" tvg-name="嗨球·英乙 弗利特伍德vs克鲁 直播50" tvg-logo="https://cdn.sportnanoapi.com/football/team/e9e4ef61f8774c7df9bcfc7a4cc32a08.png" group-title="嗨球·英乙",嗨球·英乙 弗利特伍德vs克鲁 直播50
+https://hello.ooo0ooo.top/live/4563189.m3u8
+#EXTINF:-1 tvg-id="hiqiu80" tvg-name="嗨球·英乙 弗利特伍德vs克鲁 高清50" tvg-logo="https://cdn.sportnanoapi.com/football/team/e9e4ef61f8774c7df9bcfc7a4cc32a08.png" group-title="嗨球·英乙",嗨球·英乙 弗利特伍德vs克鲁 高清50
+https://hello.ooo0ooo.top/play/4563189.m3u8
+#EXTINF:-1 tvg-id="hiqiu81" tvg-name="嗨球·英乙 特兰米尔流浪vs阿克灵顿 原声64" tvg-logo="https://cdn.sportnanoapi.com/football/team/ab2dca1aa72f4b869e3ddcdc8a126122.png" group-title="嗨球·英乙",嗨球·英乙 特兰米尔流浪vs阿克灵顿 原声64
+https://pul-tenm.gkykp.com/live/sd-1-4563194.m3u8?txSecret=db6219d57f49ab5fc2438febb389f3f4&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu82" tvg-name="嗨球·英乙 特兰米尔流浪vs阿克灵顿 直播77" tvg-logo="https://cdn.sportnanoapi.com/football/team/ab2dca1aa72f4b869e3ddcdc8a126122.png" group-title="嗨球·英乙",嗨球·英乙 特兰米尔流浪vs阿克灵顿 直播77
+https://hello.ooo0ooo.top/live/4563194.m3u8
+#EXTINF:-1 tvg-id="hiqiu83" tvg-name="嗨球·英乙 特兰米尔流浪vs阿克灵顿 高清77" tvg-logo="https://cdn.sportnanoapi.com/football/team/ab2dca1aa72f4b869e3ddcdc8a126122.png" group-title="嗨球·英乙",嗨球·英乙 特兰米尔流浪vs阿克灵顿 高清77
+https://hello.ooo0ooo.top/play/4563194.m3u8
+#EXTINF:-1 tvg-id="hiqiu84" tvg-name="嗨球·英乙 索尔福德市vs格林斯比 原声63" tvg-logo="https://cdn.sportnanoapi.com/football/team/1a1ad0dd072846068375a813074cd45d.png" group-title="嗨球·英乙",嗨球·英乙 索尔福德市vs格林斯比 原声63
+https://pul-tenm.gkykp.com/live/sd-1-4563192.m3u8?txSecret=78ab7b7a7be1ea4938e762ff1335c398&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu85" tvg-name="嗨球·英乙 索尔福德市vs格林斯比 直播76" tvg-logo="https://cdn.sportnanoapi.com/football/team/1a1ad0dd072846068375a813074cd45d.png" group-title="嗨球·英乙",嗨球·英乙 索尔福德市vs格林斯比 直播76
+https://hello.ooo0ooo.top/live/4563192.m3u8
+#EXTINF:-1 tvg-id="hiqiu86" tvg-name="嗨球·英乙 索尔福德市vs格林斯比 高清76" tvg-logo="https://cdn.sportnanoapi.com/football/team/1a1ad0dd072846068375a813074cd45d.png" group-title="嗨球·英乙",嗨球·英乙 索尔福德市vs格林斯比 高清76
+https://hello.ooo0ooo.top/play/4563192.m3u8
+#EXTINF:-1 tvg-id="hiqiu87" tvg-name="嗨球·英乙 罗瑟汉姆vs罗奇代尔 原声62" tvg-logo="https://cdn.sportnanoapi.com/football/team/5be9b81cf7b70668ce478ba986dcc5d1.png" group-title="嗨球·英乙",嗨球·英乙 罗瑟汉姆vs罗奇代尔 原声62
+https://pul-tenm.gkykp.com/live/sd-1-4563191.m3u8?txSecret=5b2fd2b3b3e2aecf3f48c4d780dc1abc&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu88" tvg-name="嗨球·英乙 罗瑟汉姆vs罗奇代尔 直播75" tvg-logo="https://cdn.sportnanoapi.com/football/team/5be9b81cf7b70668ce478ba986dcc5d1.png" group-title="嗨球·英乙",嗨球·英乙 罗瑟汉姆vs罗奇代尔 直播75
+https://hello.ooo0ooo.top/live/4563191.m3u8
+#EXTINF:-1 tvg-id="hiqiu89" tvg-name="嗨球·英乙 罗瑟汉姆vs罗奇代尔 高清75" tvg-logo="https://cdn.sportnanoapi.com/football/team/5be9b81cf7b70668ce478ba986dcc5d1.png" group-title="嗨球·英乙",嗨球·英乙 罗瑟汉姆vs罗奇代尔 高清75
+https://hello.ooo0ooo.top/play/4563191.m3u8
+#EXTINF:-1 tvg-id="hiqiu90" tvg-name="嗨球·英冠 卡迪夫城vs米尔沃尔 原声18" tvg-logo="https://cdn.sportnanoapi.com/football/team/96e93477bd9f240151e87ec723cdf945.png" group-title="嗨球·英冠",嗨球·英冠 卡迪夫城vs米尔沃尔 原声18
+https://pul-tenm.gkykp.com/live/sd-1-4563777.m3u8?txSecret=29cbe0e2b34f295f6adf62531ccbc1e0&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu91" tvg-name="嗨球·英冠 卡迪夫城vs米尔沃尔 直播29" tvg-logo="https://cdn.sportnanoapi.com/football/team/96e93477bd9f240151e87ec723cdf945.png" group-title="嗨球·英冠",嗨球·英冠 卡迪夫城vs米尔沃尔 直播29
+https://hello.ooo0ooo.top/live/4563777.m3u8
+#EXTINF:-1 tvg-id="hiqiu92" tvg-name="嗨球·英冠 卡迪夫城vs米尔沃尔 高清29" tvg-logo="https://cdn.sportnanoapi.com/football/team/96e93477bd9f240151e87ec723cdf945.png" group-title="嗨球·英冠",嗨球·英冠 卡迪夫城vs米尔沃尔 高清29
+https://hello.ooo0ooo.top/play/4563777.m3u8
+#EXTINF:-1 tvg-id="hiqiu93" tvg-name="嗨球·英冠 女王公园vs布里斯托尔城 原声15" tvg-logo="https://cdn.sportnanoapi.com/football/team/701e0713c180fa36266b425447d2f9c0.png" group-title="嗨球·英冠",嗨球·英冠 女王公园vs布里斯托尔城 原声15
+https://pul-tenm.gkykp.com/live/sd-1-4563774.m3u8?txSecret=bc894ed902d3dc4c5fc4a4f169e80987&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu94" tvg-name="嗨球·英冠 女王公园vs布里斯托尔城 直播31" tvg-logo="https://cdn.sportnanoapi.com/football/team/701e0713c180fa36266b425447d2f9c0.png" group-title="嗨球·英冠",嗨球·英冠 女王公园vs布里斯托尔城 直播31
+https://hello.ooo0ooo.top/live/4563774.m3u8
+#EXTINF:-1 tvg-id="hiqiu95" tvg-name="嗨球·英冠 女王公园vs布里斯托尔城 高清31" tvg-logo="https://cdn.sportnanoapi.com/football/team/701e0713c180fa36266b425447d2f9c0.png" group-title="嗨球·英冠",嗨球·英冠 女王公园vs布里斯托尔城 高清31
+https://hello.ooo0ooo.top/play/4563774.m3u8
+#EXTINF:-1 tvg-id="hiqiu96" tvg-name="嗨球·英冠 布莱克本vs伯明翰 原声10" tvg-logo="https://cdn.sportnanoapi.com/football/team/d8ae192476c8c5883682978c994ebe5b.png" group-title="嗨球·英冠",嗨球·英冠 布莱克本vs伯明翰 原声10
+https://pul-tenm.gkykp.com/live/sd-1-4563768.m3u8?txSecret=9c178a390310b16baca798b89edb413a&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu97" tvg-name="嗨球·英冠 布莱克本vs伯明翰 直播36" tvg-logo="https://cdn.sportnanoapi.com/football/team/d8ae192476c8c5883682978c994ebe5b.png" group-title="嗨球·英冠",嗨球·英冠 布莱克本vs伯明翰 直播36
+https://hello.ooo0ooo.top/live/4563768.m3u8
+#EXTINF:-1 tvg-id="hiqiu98" tvg-name="嗨球·英冠 布莱克本vs伯明翰 高清36" tvg-logo="https://cdn.sportnanoapi.com/football/team/d8ae192476c8c5883682978c994ebe5b.png" group-title="嗨球·英冠",嗨球·英冠 布莱克本vs伯明翰 高清36
+https://hello.ooo0ooo.top/play/4563768.m3u8
+#EXTINF:-1 tvg-id="hiqiu99" tvg-name="嗨球·英冠 斯托克城vs雷克瑟姆 原声19" tvg-logo="https://cdn.sportnanoapi.com/football/team/0940f5d85ff24758b56578fcae90c750.png" group-title="嗨球·英冠",嗨球·英冠 斯托克城vs雷克瑟姆 原声19
+https://pul-tenm.gkykp.com/live/sd-1-4563778.m3u8?txSecret=0b91db36fe30bfae708aaa8d5c6009ce&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu100" tvg-name="嗨球·英冠 斯托克城vs雷克瑟姆 直播28" tvg-logo="https://cdn.sportnanoapi.com/football/team/0940f5d85ff24758b56578fcae90c750.png" group-title="嗨球·英冠",嗨球·英冠 斯托克城vs雷克瑟姆 直播28
+https://hello.ooo0ooo.top/live/4563778.m3u8
+#EXTINF:-1 tvg-id="hiqiu101" tvg-name="嗨球·英冠 斯托克城vs雷克瑟姆 高清28" tvg-logo="https://cdn.sportnanoapi.com/football/team/0940f5d85ff24758b56578fcae90c750.png" group-title="嗨球·英冠",嗨球·英冠 斯托克城vs雷克瑟姆 高清28
+https://hello.ooo0ooo.top/play/4563778.m3u8
+#EXTINF:-1 tvg-id="hiqiu102" tvg-name="嗨球·英冠 普雷斯顿vs德比郡 原声14" tvg-logo="https://cdn.sportnanoapi.com/football/team/dbad1348304545f3d121cfd3e59395ab.png" group-title="嗨球·英冠",嗨球·英冠 普雷斯顿vs德比郡 原声14
+https://pul-tenm.gkykp.com/live/sd-1-4563773.m3u8?txSecret=b6411d270eb7626484a924976726610a&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu103" tvg-name="嗨球·英冠 普雷斯顿vs德比郡 直播32" tvg-logo="https://cdn.sportnanoapi.com/football/team/dbad1348304545f3d121cfd3e59395ab.png" group-title="嗨球·英冠",嗨球·英冠 普雷斯顿vs德比郡 直播32
+https://hello.ooo0ooo.top/live/4563773.m3u8
+#EXTINF:-1 tvg-id="hiqiu104" tvg-name="嗨球·英冠 普雷斯顿vs德比郡 高清32" tvg-logo="https://cdn.sportnanoapi.com/football/team/dbad1348304545f3d121cfd3e59395ab.png" group-title="嗨球·英冠",嗨球·英冠 普雷斯顿vs德比郡 高清32
+https://hello.ooo0ooo.top/play/4563773.m3u8
+#EXTINF:-1 tvg-id="hiqiu105" tvg-name="嗨球·英冠 朴茨茅斯vs沃特福德 原声13" tvg-logo="https://cdn.sportnanoapi.com/football/team/2f360e96a024fd54255d0ed941e9075e.png" group-title="嗨球·英冠",嗨球·英冠 朴茨茅斯vs沃特福德 原声13
+https://pul-tenm.gkykp.com/live/sd-1-4563772.m3u8?txSecret=5cf9a4e59b634a523c69bf71c213140b&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu106" tvg-name="嗨球·英冠 朴茨茅斯vs沃特福德 直播33" tvg-logo="https://cdn.sportnanoapi.com/football/team/2f360e96a024fd54255d0ed941e9075e.png" group-title="嗨球·英冠",嗨球·英冠 朴茨茅斯vs沃特福德 直播33
+https://hello.ooo0ooo.top/live/4563772.m3u8
+#EXTINF:-1 tvg-id="hiqiu107" tvg-name="嗨球·英冠 朴茨茅斯vs沃特福德 高清33" tvg-logo="https://cdn.sportnanoapi.com/football/team/2f360e96a024fd54255d0ed941e9075e.png" group-title="嗨球·英冠",嗨球·英冠 朴茨茅斯vs沃特福德 高清33
+https://hello.ooo0ooo.top/play/4563772.m3u8
+#EXTINF:-1 tvg-id="hiqiu108" tvg-name="嗨球·英冠 林肯城vs西布罗姆维奇 原声12" tvg-logo="https://cdn.sportnanoapi.com/football/team/8447d677d0ec4da28a9e8a8fddbbc53e.png" group-title="嗨球·英冠",嗨球·英冠 林肯城vs西布罗姆维奇 原声12
+https://pul-tenm.gkykp.com/live/sd-1-4563771.m3u8?txSecret=2353bc3167145d9c0ebfd2f9ae01a768&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu109" tvg-name="嗨球·英冠 林肯城vs西布罗姆维奇 直播34" tvg-logo="https://cdn.sportnanoapi.com/football/team/8447d677d0ec4da28a9e8a8fddbbc53e.png" group-title="嗨球·英冠",嗨球·英冠 林肯城vs西布罗姆维奇 直播34
+https://hello.ooo0ooo.top/live/4563771.m3u8
+#EXTINF:-1 tvg-id="hiqiu110" tvg-name="嗨球·英冠 林肯城vs西布罗姆维奇 高清34" tvg-logo="https://cdn.sportnanoapi.com/football/team/8447d677d0ec4da28a9e8a8fddbbc53e.png" group-title="嗨球·英冠",嗨球·英冠 林肯城vs西布罗姆维奇 高清34
+https://hello.ooo0ooo.top/play/4563771.m3u8
+#EXTINF:-1 tvg-id="hiqiu111" tvg-name="嗨球·英冠 查尔顿vs南安普顿 原声11" tvg-logo="https://cdn.sportnanoapi.com/football/team/c6a2a1ae9f05aeb030cd7578e4614386.png" group-title="嗨球·英冠",嗨球·英冠 查尔顿vs南安普顿 原声11
+https://pul-tenm.gkykp.com/live/sd-1-4563770.m3u8?txSecret=1991bc88c0fd208faa5632e116824aa6&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu112" tvg-name="嗨球·英冠 查尔顿vs南安普顿 直播35" tvg-logo="https://cdn.sportnanoapi.com/football/team/c6a2a1ae9f05aeb030cd7578e4614386.png" group-title="嗨球·英冠",嗨球·英冠 查尔顿vs南安普顿 直播35
+https://hello.ooo0ooo.top/live/4563770.m3u8
+#EXTINF:-1 tvg-id="hiqiu113" tvg-name="嗨球·英冠 查尔顿vs南安普顿 高清35" tvg-logo="https://cdn.sportnanoapi.com/football/team/c6a2a1ae9f05aeb030cd7578e4614386.png" group-title="嗨球·英冠",嗨球·英冠 查尔顿vs南安普顿 高清35
+https://hello.ooo0ooo.top/play/4563770.m3u8
+#EXTINF:-1 tvg-id="hiqiu114" tvg-name="嗨球·英冠 狼队vs斯旺西 原声20" tvg-logo="https://cdn.sportnanoapi.com/football/team/5759932ca2512c6701d86dfbd58380a7.png" group-title="嗨球·英冠",嗨球·英冠 狼队vs斯旺西 原声20
+https://pul-tenm.gkykp.com/live/sd-1-4563779.m3u8?txSecret=4054e3564907229ad80b6d58dcdc171e&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu115" tvg-name="嗨球·英冠 狼队vs斯旺西 直播27" tvg-logo="https://cdn.sportnanoapi.com/football/team/5759932ca2512c6701d86dfbd58380a7.png" group-title="嗨球·英冠",嗨球·英冠 狼队vs斯旺西 直播27
+https://hello.ooo0ooo.top/live/4563779.m3u8
+#EXTINF:-1 tvg-id="hiqiu116" tvg-name="嗨球·英冠 狼队vs斯旺西 高清27" tvg-logo="https://cdn.sportnanoapi.com/football/team/5759932ca2512c6701d86dfbd58380a7.png" group-title="嗨球·英冠",嗨球·英冠 狼队vs斯旺西 高清27
+https://hello.ooo0ooo.top/play/4563779.m3u8
+#EXTINF:-1 tvg-id="hiqiu117" tvg-name="嗨球·英冠 西汉姆联vs诺维奇 原声16" tvg-logo="https://cdn.sportnanoapi.com/football/team/d71ebda5c7fbca9093a1c2978c46f619.png" group-title="嗨球·英冠",嗨球·英冠 西汉姆联vs诺维奇 原声16
+https://pul-tenm.gkykp.com/live/sd-1-4563776.m3u8?txSecret=0ce262bccece532e1e0477b8607cfd38&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu118" tvg-name="嗨球·英冠 西汉姆联vs诺维奇 直播30" tvg-logo="https://cdn.sportnanoapi.com/football/team/d71ebda5c7fbca9093a1c2978c46f619.png" group-title="嗨球·英冠",嗨球·英冠 西汉姆联vs诺维奇 直播30
+https://hello.ooo0ooo.top/live/4563776.m3u8
+#EXTINF:-1 tvg-id="hiqiu119" tvg-name="嗨球·英冠 西汉姆联vs诺维奇 高清30" tvg-logo="https://cdn.sportnanoapi.com/football/team/d71ebda5c7fbca9093a1c2978c46f619.png" group-title="嗨球·英冠",嗨球·英冠 西汉姆联vs诺维奇 高清30
+https://hello.ooo0ooo.top/play/4563776.m3u8
+#EXTINF:-1 tvg-id="hiqiu120" tvg-name="嗨球·英甲 伯顿vs谢周三 原声42" tvg-logo="https://cdn.sportnanoapi.com/football/team/b4cce79ae59a43c0bca1de733c049f97.png" group-title="嗨球·英甲",嗨球·英甲 伯顿vs谢周三 原声42
+https://pul-tenm.gkykp.com/live/sd-1-4562617.m3u8?txSecret=d677a26b75655f25d07a15f937efa13b&txTime=6B313600
+#EXTINF:-1 tvg-id="hiqiu121" tvg-name="嗨球·英甲 伯顿vs谢周三 直播57" tvg-logo="https://cdn.sportnanoapi.com/football/team/b4cce79ae59a43c0bca1de733c049f97.png" group-title="嗨球·英甲",嗨球·英甲 伯顿vs谢周三 直播57
+https://hello.ooo0ooo.top/live/4562617.m3u8
+#EXTINF:-1 tvg-id="hiqiu122" tvg-name="嗨球·英甲 伯顿vs谢周三 高清57" tvg-logo="https://cdn.sportnanoapi.com/football/team/b4cce79ae59a43c0bca1de733c049f97.png" group-title="嗨球·英甲",嗨球·英甲 伯顿vs谢周三 高清57
+https://hello.ooo0ooo.top/play/4562617.m3u8
+#EXTINF:-1 tvg-id="hiqiu123" tvg-name="嗨球·英甲 卢顿vs布罗姆利 原声46" tvg-logo="https://cdn.sportnanoapi.com/football/team/16bc06f57acb460eb9963a1fa87902b4.png" group-title="嗨球·英甲",嗨球·英甲 卢顿vs布罗姆利 原声46
+https://pul-tenm.gkykp.com/live/sd-1-4562621.m3u8?txSecret=cbb880cb9feefad9b58d7b4753124b79&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu124" tvg-name="嗨球·英甲 卢顿vs布罗姆利 直播61" tvg-logo="https://cdn.sportnanoapi.com/football/team/16bc06f57acb460eb9963a1fa87902b4.png" group-title="嗨球·英甲",嗨球·英甲 卢顿vs布罗姆利 直播61
+https://hello.ooo0ooo.top/live/4562621.m3u8
+#EXTINF:-1 tvg-id="hiqiu125" tvg-name="嗨球·英甲 卢顿vs布罗姆利 高清61" tvg-logo="https://cdn.sportnanoapi.com/football/team/16bc06f57acb460eb9963a1fa87902b4.png" group-title="嗨球·英甲",嗨球·英甲 卢顿vs布罗姆利 高清61
+https://hello.ooo0ooo.top/play/4562621.m3u8
+#EXTINF:-1 tvg-id="hiqiu126" tvg-name="嗨球·英甲 哈德斯菲尔德vs布莱克浦 原声44" tvg-logo="https://cdn.sportnanoapi.com/football/team/feb826d3073e7fdda27bea60a979c7bb.png" group-title="嗨球·英甲",嗨球·英甲 哈德斯菲尔德vs布莱克浦 原声44
+https://pul-tenm.gkykp.com/live/sd-1-4562619.m3u8?txSecret=eb38516784523b9dcc784335f4f499d8&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu127" tvg-name="嗨球·英甲 哈德斯菲尔德vs布莱克浦 直播59" tvg-logo="https://cdn.sportnanoapi.com/football/team/feb826d3073e7fdda27bea60a979c7bb.png" group-title="嗨球·英甲",嗨球·英甲 哈德斯菲尔德vs布莱克浦 直播59
+https://hello.ooo0ooo.top/live/4562619.m3u8
+#EXTINF:-1 tvg-id="hiqiu128" tvg-name="嗨球·英甲 哈德斯菲尔德vs布莱克浦 高清59" tvg-logo="https://cdn.sportnanoapi.com/football/team/feb826d3073e7fdda27bea60a979c7bb.png" group-title="嗨球·英甲",嗨球·英甲 哈德斯菲尔德vs布莱克浦 高清59
+https://hello.ooo0ooo.top/play/4562619.m3u8
+#EXTINF:-1 tvg-id="hiqiu129" tvg-name="嗨球·英甲 唐卡斯特vs维冈竞技 原声43" tvg-logo="https://cdn.sportnanoapi.com/football/team/36fad8e54349d4917a8b098dc2c1aa2d.png" group-title="嗨球·英甲",嗨球·英甲 唐卡斯特vs维冈竞技 原声43
+https://pul-tenm.gkykp.com/live/sd-1-4562618.m3u8?txSecret=05269348579e5903d73cc99b21ca1987&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu130" tvg-name="嗨球·英甲 唐卡斯特vs维冈竞技 直播58" tvg-logo="https://cdn.sportnanoapi.com/football/team/36fad8e54349d4917a8b098dc2c1aa2d.png" group-title="嗨球·英甲",嗨球·英甲 唐卡斯特vs维冈竞技 直播58
+https://hello.ooo0ooo.top/live/4562618.m3u8
+#EXTINF:-1 tvg-id="hiqiu131" tvg-name="嗨球·英甲 唐卡斯特vs维冈竞技 高清58" tvg-logo="https://cdn.sportnanoapi.com/football/team/36fad8e54349d4917a8b098dc2c1aa2d.png" group-title="嗨球·英甲",嗨球·英甲 唐卡斯特vs维冈竞技 高清58
+https://hello.ooo0ooo.top/play/4562618.m3u8
+#EXTINF:-1 tvg-id="hiqiu132" tvg-name="嗨球·英甲 布拉德福德vs斯托克港 原声41" tvg-logo="https://cdn.sportnanoapi.com/football/team/146d903844b14981ba52c5b557bbca0b.png" group-title="嗨球·英甲",嗨球·英甲 布拉德福德vs斯托克港 原声41
+https://pul-tenm.gkykp.com/live/sd-1-4562616.m3u8?txSecret=15739d393d383309f03083f4b68c6fae&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu133" tvg-name="嗨球·英甲 布拉德福德vs斯托克港 直播56" tvg-logo="https://cdn.sportnanoapi.com/football/team/146d903844b14981ba52c5b557bbca0b.png" group-title="嗨球·英甲",嗨球·英甲 布拉德福德vs斯托克港 直播56
+https://hello.ooo0ooo.top/live/4562616.m3u8
+#EXTINF:-1 tvg-id="hiqiu134" tvg-name="嗨球·英甲 布拉德福德vs斯托克港 高清56" tvg-logo="https://cdn.sportnanoapi.com/football/team/146d903844b14981ba52c5b557bbca0b.png" group-title="嗨球·英甲",嗨球·英甲 布拉德福德vs斯托克港 高清56
+https://hello.ooo0ooo.top/play/4562616.m3u8
+#EXTINF:-1 tvg-id="hiqiu135" tvg-name="嗨球·英甲 彼得堡联vs韦康比流浪者 原声39" tvg-logo="https://cdn.sportnanoapi.com/football/team/20b5bc9f26d0417e99737668bb5f67b9.png" group-title="嗨球·英甲",嗨球·英甲 彼得堡联vs韦康比流浪者 原声39
+https://pul-tenm.gkykp.com/live/sd-1-4562626.m3u8?txSecret=c9874c3cde911c94cec5d4b5a5d7c905&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu136" tvg-name="嗨球·英甲 彼得堡联vs韦康比流浪者 直播42" tvg-logo="https://cdn.sportnanoapi.com/football/team/20b5bc9f26d0417e99737668bb5f67b9.png" group-title="嗨球·英甲",嗨球·英甲 彼得堡联vs韦康比流浪者 直播42
+https://hello.ooo0ooo.top/live/4562626.m3u8
+#EXTINF:-1 tvg-id="hiqiu137" tvg-name="嗨球·英甲 彼得堡联vs韦康比流浪者 高清42" tvg-logo="https://cdn.sportnanoapi.com/football/team/20b5bc9f26d0417e99737668bb5f67b9.png" group-title="嗨球·英甲",嗨球·英甲 彼得堡联vs韦康比流浪者 高清42
+https://hello.ooo0ooo.top/play/4562626.m3u8
+#EXTINF:-1 tvg-id="hiqiu138" tvg-name="嗨球·英甲 斯蒂夫尼奇vs雷丁 原声51" tvg-logo="https://cdn.sportnanoapi.com/football/team/cbcc60f4486d4372960c7e37ca1356bd.png" group-title="嗨球·英甲",嗨球·英甲 斯蒂夫尼奇vs雷丁 原声51
+https://pul-tenm.gkykp.com/live/sd-1-4562627.m3u8?txSecret=04759377962072c3c2f3a548285d9995&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu139" tvg-name="嗨球·英甲 斯蒂夫尼奇vs雷丁 直播66" tvg-logo="https://cdn.sportnanoapi.com/football/team/cbcc60f4486d4372960c7e37ca1356bd.png" group-title="嗨球·英甲",嗨球·英甲 斯蒂夫尼奇vs雷丁 直播66
+https://hello.ooo0ooo.top/live/4562627.m3u8
+#EXTINF:-1 tvg-id="hiqiu140" tvg-name="嗨球·英甲 斯蒂夫尼奇vs雷丁 高清66" tvg-logo="https://cdn.sportnanoapi.com/football/team/cbcc60f4486d4372960c7e37ca1356bd.png" group-title="嗨球·英甲",嗨球·英甲 斯蒂夫尼奇vs雷丁 高清66
+https://hello.ooo0ooo.top/play/4562627.m3u8
+#EXTINF:-1 tvg-id="hiqiu141" tvg-name="嗨球·英甲 曼斯菲尔德vs巴恩斯利 原声47" tvg-logo="https://cdn.sportnanoapi.com/football/team/85b73a0e5e790787ff4c0b40195f7999.png" group-title="嗨球·英甲",嗨球·英甲 曼斯菲尔德vs巴恩斯利 原声47
+https://pul-tenm.gkykp.com/live/sd-1-4562622.m3u8?txSecret=eb2a4ce440057cc2221bbe0d18059fe2&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu142" tvg-name="嗨球·英甲 曼斯菲尔德vs巴恩斯利 直播62" tvg-logo="https://cdn.sportnanoapi.com/football/team/85b73a0e5e790787ff4c0b40195f7999.png" group-title="嗨球·英甲",嗨球·英甲 曼斯菲尔德vs巴恩斯利 直播62
+https://hello.ooo0ooo.top/live/4562622.m3u8
+#EXTINF:-1 tvg-id="hiqiu143" tvg-name="嗨球·英甲 曼斯菲尔德vs巴恩斯利 高清62" tvg-logo="https://cdn.sportnanoapi.com/football/team/85b73a0e5e790787ff4c0b40195f7999.png" group-title="嗨球·英甲",嗨球·英甲 曼斯菲尔德vs巴恩斯利 高清62
+https://hello.ooo0ooo.top/play/4562622.m3u8
+#EXTINF:-1 tvg-id="hiqiu144" tvg-name="嗨球·英甲 牛津联vs普利茅斯 原声50" tvg-logo="https://cdn.sportnanoapi.com/football/team/67ce0804944640bc8d67e886879b77c4.png" group-title="嗨球·英甲",嗨球·英甲 牛津联vs普利茅斯 原声50
+https://pul-tenm.gkykp.com/live/sd-1-4562625.m3u8?txSecret=e8ee15fcc8dda01e84dcc1862992e252&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu145" tvg-name="嗨球·英甲 牛津联vs普利茅斯 直播65" tvg-logo="https://cdn.sportnanoapi.com/football/team/67ce0804944640bc8d67e886879b77c4.png" group-title="嗨球·英甲",嗨球·英甲 牛津联vs普利茅斯 直播65
+https://hello.ooo0ooo.top/live/4562625.m3u8
+#EXTINF:-1 tvg-id="hiqiu146" tvg-name="嗨球·英甲 牛津联vs普利茅斯 高清65" tvg-logo="https://cdn.sportnanoapi.com/football/team/67ce0804944640bc8d67e886879b77c4.png" group-title="嗨球·英甲",嗨球·英甲 牛津联vs普利茅斯 高清65
+https://hello.ooo0ooo.top/play/4562625.m3u8
+#EXTINF:-1 tvg-id="hiqiu147" tvg-name="嗨球·英甲 米尔顿凯恩斯vs莱顿东方 原声48" tvg-logo="https://cdn.sportnanoapi.com/football/team/d1766dcac42540eaa344657832dab923.png" group-title="嗨球·英甲",嗨球·英甲 米尔顿凯恩斯vs莱顿东方 原声48
+https://pul-tenm.gkykp.com/live/sd-1-4562623.m3u8?txSecret=763314198bdb545a56f4d5f39515c591&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu148" tvg-name="嗨球·英甲 米尔顿凯恩斯vs莱顿东方 直播63" tvg-logo="https://cdn.sportnanoapi.com/football/team/d1766dcac42540eaa344657832dab923.png" group-title="嗨球·英甲",嗨球·英甲 米尔顿凯恩斯vs莱顿东方 直播63
+https://hello.ooo0ooo.top/live/4562623.m3u8
+#EXTINF:-1 tvg-id="hiqiu149" tvg-name="嗨球·英甲 米尔顿凯恩斯vs莱顿东方 高清63" tvg-logo="https://cdn.sportnanoapi.com/football/team/d1766dcac42540eaa344657832dab923.png" group-title="嗨球·英甲",嗨球·英甲 米尔顿凯恩斯vs莱顿东方 高清63
+https://hello.ooo0ooo.top/play/4562623.m3u8
+#EXTINF:-1 tvg-id="hiqiu150" tvg-name="嗨球·英甲 莱斯特城vsAFC温布尔登 原声45" tvg-logo="https://cdn.sportnanoapi.com/football/team/37aec5cf94aa5fa74a012b5413d52d06.png" group-title="嗨球·英甲",嗨球·英甲 莱斯特城vsAFC温布尔登 原声45
+https://pul-tenm.gkykp.com/live/sd-1-4562620.m3u8?txSecret=a8f20093bbe08e2ddebfeaca7da84d50&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu151" tvg-name="嗨球·英甲 莱斯特城vsAFC温布尔登 直播60" tvg-logo="https://cdn.sportnanoapi.com/football/team/37aec5cf94aa5fa74a012b5413d52d06.png" group-title="嗨球·英甲",嗨球·英甲 莱斯特城vsAFC温布尔登 直播60
+https://hello.ooo0ooo.top/live/4562620.m3u8
+#EXTINF:-1 tvg-id="hiqiu152" tvg-name="嗨球·英甲 莱斯特城vsAFC温布尔登 高清60" tvg-logo="https://cdn.sportnanoapi.com/football/team/37aec5cf94aa5fa74a012b5413d52d06.png" group-title="嗨球·英甲",嗨球·英甲 莱斯特城vsAFC温布尔登 高清60
+https://hello.ooo0ooo.top/play/4562620.m3u8
+#EXTINF:-1 tvg-id="hiqiu153" tvg-name="嗨球·英甲 诺茨郡vs剑桥联 原声49" tvg-logo="https://cdn.sportnanoapi.com/football/team/5d7e2120911c40529cd269812b8326a6.png" group-title="嗨球·英甲",嗨球·英甲 诺茨郡vs剑桥联 原声49
+https://pul-tenm.gkykp.com/live/sd-1-4562624.m3u8?txSecret=8b476e89115513091bf5a0f30694f1db&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu154" tvg-name="嗨球·英甲 诺茨郡vs剑桥联 直播64" tvg-logo="https://cdn.sportnanoapi.com/football/team/5d7e2120911c40529cd269812b8326a6.png" group-title="嗨球·英甲",嗨球·英甲 诺茨郡vs剑桥联 直播64
+https://hello.ooo0ooo.top/live/4562624.m3u8
+#EXTINF:-1 tvg-id="hiqiu155" tvg-name="嗨球·英甲 诺茨郡vs剑桥联 高清64" tvg-logo="https://cdn.sportnanoapi.com/football/team/5d7e2120911c40529cd269812b8326a6.png" group-title="嗨球·英甲",嗨球·英甲 诺茨郡vs剑桥联 高清64
+https://hello.ooo0ooo.top/play/4562624.m3u8
+#EXTINF:-1 tvg-id="hiqiu156" tvg-name="嗨球·英超 伊普斯维奇vs布伦特福德 原声4" tvg-logo="https://cdn.sportnanoapi.com/football/team/08a5f0316b334cf59f2f76e2266e90c3.png" group-title="嗨球·英超",嗨球·英超 伊普斯维奇vs布伦特福德 原声4
+https://pul-tenm.gkykp.com/live/hd-en-1-4558714.m3u8?txSecret=6e154d4e053b3b1a36ebb5827bfb8e1d&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu157" tvg-name="嗨球·英超 伊普斯维奇vs布伦特福德 直播40" tvg-logo="https://cdn.sportnanoapi.com/football/team/08a5f0316b334cf59f2f76e2266e90c3.png" group-title="嗨球·英超",嗨球·英超 伊普斯维奇vs布伦特福德 直播40
+https://hello.ooo0ooo.top/live/4558714.m3u8
+#EXTINF:-1 tvg-id="hiqiu158" tvg-name="嗨球·英超 伊普斯维奇vs布伦特福德 高清40" tvg-logo="https://cdn.sportnanoapi.com/football/team/08a5f0316b334cf59f2f76e2266e90c3.png" group-title="嗨球·英超",嗨球·英超 伊普斯维奇vs布伦特福德 高清40
+https://hello.ooo0ooo.top/play/4558714.m3u8
+#EXTINF:-1 tvg-id="hiqiu159" tvg-name="嗨球·英超 埃弗顿vs桑德兰 原声1" tvg-logo="https://cdn.sportnanoapi.com/football/team/fdcff36e72474aa59d3c9f20afce7649.png" group-title="嗨球·英超",嗨球·英超 埃弗顿vs桑德兰 原声1
+https://pul-tenm.gkykp.com/live/hd-en-1-4558704.m3u8?txSecret=5c304c0c30fd7106c1dfc6be71fddc37&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu160" tvg-name="嗨球·英超 埃弗顿vs桑德兰 直播41" tvg-logo="https://cdn.sportnanoapi.com/football/team/fdcff36e72474aa59d3c9f20afce7649.png" group-title="嗨球·英超",嗨球·英超 埃弗顿vs桑德兰 直播41
+https://hello.ooo0ooo.top/live/4558704.m3u8
+#EXTINF:-1 tvg-id="hiqiu161" tvg-name="嗨球·英超 埃弗顿vs桑德兰 高清41" tvg-logo="https://cdn.sportnanoapi.com/football/team/fdcff36e72474aa59d3c9f20afce7649.png" group-title="嗨球·英超",嗨球·英超 埃弗顿vs桑德兰 高清41
+https://hello.ooo0ooo.top/play/4558704.m3u8
+#EXTINF:-1 tvg-id="hiqiu162" tvg-name="嗨球·英超 富勒姆vs布莱顿 原声8" tvg-logo="https://cdn.sportnanoapi.com/football/team/01ac732387904b048bc6982a4f45670f.png" group-title="嗨球·英超",嗨球·英超 富勒姆vs布莱顿 原声8
+https://pul-tenm.gkykp.com/live/hd-en-1-4558826.m3u8?txSecret=c3fd43820fb5cd4e16a5d319b5c6e223&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu163" tvg-name="嗨球·英超 富勒姆vs布莱顿 直播38" tvg-logo="https://cdn.sportnanoapi.com/football/team/01ac732387904b048bc6982a4f45670f.png" group-title="嗨球·英超",嗨球·英超 富勒姆vs布莱顿 直播38
+https://hello.ooo0ooo.top/live/4558826.m3u8
+#EXTINF:-1 tvg-id="hiqiu164" tvg-name="嗨球·英超 富勒姆vs布莱顿 高清38" tvg-logo="https://cdn.sportnanoapi.com/football/team/01ac732387904b048bc6982a4f45670f.png" group-title="嗨球·英超",嗨球·英超 富勒姆vs布莱顿 高清38
+https://hello.ooo0ooo.top/play/4558826.m3u8
+#EXTINF:-1 tvg-id="hiqiu165" tvg-name="嗨球·英超 热刺vs伯恩茅斯 原声7" tvg-logo="https://cdn.sportnanoapi.com/football/team/25f7ecf7a7274adfad2f458d1cca63d2.png" group-title="嗨球·英超",嗨球·英超 热刺vs伯恩茅斯 原声7
+https://pul-tenm.gkykp.com/live/hd-en-1-4558722.m3u8?txSecret=a47b9a707740f99f938a7624ae6fa1aa&txTime=6B313678
+#EXTINF:-1 tvg-id="hiqiu166" tvg-name="嗨球·英超 热刺vs伯恩茅斯 直播39" tvg-logo="https://cdn.sportnanoapi.com/football/team/25f7ecf7a7274adfad2f458d1cca63d2.png" group-title="嗨球·英超",嗨球·英超 热刺vs伯恩茅斯 直播39
+https://hello.ooo0ooo.top/live/4558722.m3u8
+#EXTINF:-1 tvg-id="hiqiu167" tvg-name="嗨球·英超 热刺vs伯恩茅斯 高清39" tvg-logo="https://cdn.sportnanoapi.com/football/team/25f7ecf7a7274adfad2f458d1cca63d2.png" group-title="嗨球·英超",嗨球·英超 热刺vs伯恩茅斯 高清39
+https://hello.ooo0ooo.top/play/4558722.m3u8
