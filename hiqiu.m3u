@@ -1,13 +1,25 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="hiqiu1" tvg-name="嗨球·NBA 爵士vs步行者 原声1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/8c88df221129169246c5b8a82955fa34.png" group-title="嗨球·NBA",嗨球·NBA 爵士vs步行者 原声1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931882.m3u8?txSecret=9d1da62ea1df650a43c912de6d1c35bf&txTime=6B319FF0
-#EXTINF:-1 tvg-id="hiqiu2" tvg-name="嗨球·NBA 爵士vs步行者 直播3" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/8c88df221129169246c5b8a82955fa34.png" group-title="嗨球·NBA",嗨球·NBA 爵士vs步行者 直播3
-https://hello.ooo0ooo.top/live/3931882.m3u8
-#EXTINF:-1 tvg-id="hiqiu3" tvg-name="嗨球·NBA 爵士vs步行者 高清3" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/8c88df221129169246c5b8a82955fa34.png" group-title="嗨球·NBA",嗨球·NBA 爵士vs步行者 高清3
-https://hello.ooo0ooo.top/play/3931882.m3u8
-#EXTINF:-1 tvg-id="hiqiu4" tvg-name="嗨球·NBA 篮网vs鹈鹕 原声3" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4150a647c6e381a69980e98bb86582a5.png" group-title="嗨球·NBA",嗨球·NBA 篮网vs鹈鹕 原声3
-https://pul-tenm.gkykp.com/live/hd-en-2-3931883.m3u8?txSecret=fac0ac4a4173d0c17fc5ffb5cdb3e0d1&txTime=6B319FF0
-#EXTINF:-1 tvg-id="hiqiu5" tvg-name="嗨球·NBA 篮网vs鹈鹕 直播4" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4150a647c6e381a69980e98bb86582a5.png" group-title="嗨球·NBA",嗨球·NBA 篮网vs鹈鹕 直播4
-https://hello.ooo0ooo.top/live/3931883.m3u8
-#EXTINF:-1 tvg-id="hiqiu6" tvg-name="嗨球·NBA 篮网vs鹈鹕 高清4" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4150a647c6e381a69980e98bb86582a5.png" group-title="嗨球·NBA",嗨球·NBA 篮网vs鹈鹕 高清4
-https://hello.ooo0ooo.top/play/3931883.m3u8
+#EXTINF:-1 tvg-id="hiqiu1" tvg-name="嗨球·NBA 公牛vs活塞 原声4" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f15ed15d914b6a608e9a396f03c755b0.png" group-title="嗨球·NBA",嗨球·NBA 公牛vs活塞 原声4
+https://pul-tenm.gkykp.com/live/hd-en-2-3931885.m3u8?txSecret=c0e0ca7b5a2e5adb016b3e471397607b&txTime=6B31CD68
+#EXTINF:-1 tvg-id="hiqiu2" tvg-name="嗨球·NBA 公牛vs活塞 直播6" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f15ed15d914b6a608e9a396f03c755b0.png" group-title="嗨球·NBA",嗨球·NBA 公牛vs活塞 直播6
+https://hello.ooo0ooo.top/live/3931885.m3u8
+#EXTINF:-1 tvg-id="hiqiu3" tvg-name="嗨球·NBA 公牛vs活塞 高清6" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f15ed15d914b6a608e9a396f03c755b0.png" group-title="嗨球·NBA",嗨球·NBA 公牛vs活塞 高清6
+https://hello.ooo0ooo.top/play/3931885.m3u8
+#EXTINF:-1 tvg-id="hiqiu4" tvg-name="嗨球·NBA 独行侠vs太阳 原声5" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/42d7b5ec22b2eb411d68f94a04eab742.png" group-title="嗨球·NBA",嗨球·NBA 独行侠vs太阳 原声5
+https://pul-tenm.gkykp.com/live/hd-en-2-3931886.m3u8?txSecret=b41795208bed1babc02e35b75ab517fa&txTime=6B31CD68
+#EXTINF:-1 tvg-id="hiqiu5" tvg-name="嗨球·NBA 独行侠vs太阳 直播5" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/42d7b5ec22b2eb411d68f94a04eab742.png" group-title="嗨球·NBA",嗨球·NBA 独行侠vs太阳 直播5
+https://hello.ooo0ooo.top/live/3931886.m3u8
+#EXTINF:-1 tvg-id="hiqiu6" tvg-name="嗨球·NBA 独行侠vs太阳 高清5" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/42d7b5ec22b2eb411d68f94a04eab742.png" group-title="嗨球·NBA",嗨球·NBA 独行侠vs太阳 高清5
+https://hello.ooo0ooo.top/play/3931886.m3u8
+#EXTINF:-1 tvg-id="hiqiu7" tvg-name="嗨球·哥斯甲 肯塔吉内斯vs阿拉胡埃伦斯 原声1" tvg-logo="https://cdn.sportnanoapi.com/football/team/9699f5f6a3261c965e09361142dbbdc9.png" group-title="嗨球·哥斯甲",嗨球·哥斯甲 肯塔吉内斯vs阿拉胡埃伦斯 原声1
+https://pul-tenm.gkykp.com/live/sd-1-4679245.m3u8?txSecret=e56522493ed2fad862857a1c79e0a4de&txTime=6B31CD68
+#EXTINF:-1 tvg-id="hiqiu8" tvg-name="嗨球·哥斯甲 肯塔吉内斯vs阿拉胡埃伦斯 直播2" tvg-logo="https://cdn.sportnanoapi.com/football/team/9699f5f6a3261c965e09361142dbbdc9.png" group-title="嗨球·哥斯甲",嗨球·哥斯甲 肯塔吉内斯vs阿拉胡埃伦斯 直播2
+https://hello.ooo0ooo.top/live/4679245.m3u8
+#EXTINF:-1 tvg-id="hiqiu9" tvg-name="嗨球·哥斯甲 肯塔吉内斯vs阿拉胡埃伦斯 高清2" tvg-logo="https://cdn.sportnanoapi.com/football/team/9699f5f6a3261c965e09361142dbbdc9.png" group-title="嗨球·哥斯甲",嗨球·哥斯甲 肯塔吉内斯vs阿拉胡埃伦斯 高清2
+https://hello.ooo0ooo.top/play/4679245.m3u8
+#EXTINF:-1 tvg-id="hiqiu10" tvg-name="嗨球·澳女篮 塔斯马尼亚珍宝女篮vs本迪高精灵女篮 原声6" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/901c3c708c7940dba76587f08226cb02.png" group-title="嗨球·澳女篮",嗨球·澳女篮 塔斯马尼亚珍宝女篮vs本迪高精灵女篮 原声6
+https://pul-tenm.gkykp.com/live/sd-2-3925818.m3u8?txSecret=fc3bd5f45bff0514caad2406db0efe80&txTime=6B31CD68
+#EXTINF:-1 tvg-id="hiqiu11" tvg-name="嗨球·澳女篮 塔斯马尼亚珍宝女篮vs本迪高精灵女篮 直播7" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/901c3c708c7940dba76587f08226cb02.png" group-title="嗨球·澳女篮",嗨球·澳女篮 塔斯马尼亚珍宝女篮vs本迪高精灵女篮 直播7
+https://hello.ooo0ooo.top/live/3925818.m3u8
+#EXTINF:-1 tvg-id="hiqiu12" tvg-name="嗨球·澳女篮 塔斯马尼亚珍宝女篮vs本迪高精灵女篮 高清7" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/901c3c708c7940dba76587f08226cb02.png" group-title="嗨球·澳女篮",嗨球·澳女篮 塔斯马尼亚珍宝女篮vs本迪高精灵女篮 高清7
+https://hello.ooo0ooo.top/play/3925818.m3u8
