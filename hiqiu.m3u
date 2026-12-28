@@ -1,49 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="hiqiu1" tvg-name="嗨球·NBA 国王vs爵士 原声6" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1fc010aba7ac510b5364e5f76ca4f060.png" group-title="嗨球·NBA",嗨球·NBA 国王vs爵士 原声6
-https://pul-tenm.gkykp.com/live/hd-en-2-3931893.m3u8?txSecret=6e5f15c4f5b233b5bdd6f054c406c87a&txTime=6B32FCB0
-#EXTINF:-1 tvg-id="hiqiu2" tvg-name="嗨球·NBA 国王vs爵士 直播1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1fc010aba7ac510b5364e5f76ca4f060.png" group-title="嗨球·NBA",嗨球·NBA 国王vs爵士 直播1
-https://hello.ooo0ooo.top/live/3931893.m3u8
-#EXTINF:-1 tvg-id="hiqiu3" tvg-name="嗨球·NBA 国王vs爵士 高清1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1fc010aba7ac510b5364e5f76ca4f060.png" group-title="嗨球·NBA",嗨球·NBA 国王vs爵士 高清1
-https://hello.ooo0ooo.top/play/3931893.m3u8
-#EXTINF:-1 tvg-id="hiqiu4" tvg-name="嗨球·NBA 尼克斯vs篮网 原声3" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png" group-title="嗨球·NBA",嗨球·NBA 尼克斯vs篮网 原声3
-https://pul-tenm.gkykp.com/live/hd-en-2-3931891.m3u8?txSecret=4a2213b2a6931c3cf644ffb4b05b1c3a&txTime=6B32FCB0
-#EXTINF:-1 tvg-id="hiqiu5" tvg-name="嗨球·NBA 尼克斯vs篮网 直播10" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png" group-title="嗨球·NBA",嗨球·NBA 尼克斯vs篮网 直播10
-https://hello.ooo0ooo.top/live/3931891.m3u8
-#EXTINF:-1 tvg-id="hiqiu6" tvg-name="嗨球·NBA 尼克斯vs篮网 高清10" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png" group-title="嗨球·NBA",嗨球·NBA 尼克斯vs篮网 高清10
-https://hello.ooo0ooo.top/play/3931891.m3u8
-#EXTINF:-1 tvg-id="hiqiu7" tvg-name="嗨球·NBA 活塞vs开拓者 原声5" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/3f82122a48e98eaccc5e71307eba801a.png" group-title="嗨球·NBA",嗨球·NBA 活塞vs开拓者 原声5
-https://pul-tenm.gkykp.com/live/hd-en-2-3931894.m3u8?txSecret=bfc6ed5818e07d4b7d017b300ef64d7d&txTime=6B32FCB0
-#EXTINF:-1 tvg-id="hiqiu8" tvg-name="嗨球·NBA 活塞vs开拓者 直播5" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/3f82122a48e98eaccc5e71307eba801a.png" group-title="嗨球·NBA",嗨球·NBA 活塞vs开拓者 直播5
-https://hello.ooo0ooo.top/live/3931894.m3u8
-#EXTINF:-1 tvg-id="hiqiu9" tvg-name="嗨球·NBA 活塞vs开拓者 高清5" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/3f82122a48e98eaccc5e71307eba801a.png" group-title="嗨球·NBA",嗨球·NBA 活塞vs开拓者 高清5
-https://hello.ooo0ooo.top/play/3931894.m3u8
-#EXTINF:-1 tvg-id="hiqiu10" tvg-name="嗨球·NBA 热火vs黄蜂 原声2" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ff7ccef6a6b79c6417ee8367946b0aec.png" group-title="嗨球·NBA",嗨球·NBA 热火vs黄蜂 原声2
-https://pul-tenm.gkykp.com/live/hd-en-2-3931890.m3u8?txSecret=f237dc568b6ec5fd9325b70cc98f0094&txTime=6B32FCB0
-#EXTINF:-1 tvg-id="hiqiu11" tvg-name="嗨球·NBA 热火vs黄蜂 直播11" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ff7ccef6a6b79c6417ee8367946b0aec.png" group-title="嗨球·NBA",嗨球·NBA 热火vs黄蜂 直播11
-https://hello.ooo0ooo.top/live/3931890.m3u8
-#EXTINF:-1 tvg-id="hiqiu12" tvg-name="嗨球·NBA 热火vs黄蜂 高清11" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ff7ccef6a6b79c6417ee8367946b0aec.png" group-title="嗨球·NBA",嗨球·NBA 热火vs黄蜂 高清11
-https://hello.ooo0ooo.top/play/3931890.m3u8
-#EXTINF:-1 tvg-id="hiqiu13" tvg-name="嗨球·NBA 马刺vs老鹰 原声7" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5305d1a7b721b5bef418041eff53ba82.png" group-title="嗨球·NBA",嗨球·NBA 马刺vs老鹰 原声7
-https://pul-tenm.gkykp.com/live/hd-en-2-3931895.m3u8?txSecret=70da2986bc5417bd713d2564a0cfea24&txTime=6B32FCB0
-#EXTINF:-1 tvg-id="hiqiu14" tvg-name="嗨球·NBA 马刺vs老鹰 直播3" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5305d1a7b721b5bef418041eff53ba82.png" group-title="嗨球·NBA",嗨球·NBA 马刺vs老鹰 直播3
-https://hello.ooo0ooo.top/live/3931895.m3u8
-#EXTINF:-1 tvg-id="hiqiu15" tvg-name="嗨球·NBA 马刺vs老鹰 高清3" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5305d1a7b721b5bef418041eff53ba82.png" group-title="嗨球·NBA",嗨球·NBA 马刺vs老鹰 高清3
-https://hello.ooo0ooo.top/play/3931895.m3u8
-#EXTINF:-1 tvg-id="hiqiu16" tvg-name="嗨球·NBA 骑士vs奇才 原声1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png" group-title="嗨球·NBA",嗨球·NBA 骑士vs奇才 原声1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931889.m3u8?txSecret=4ab76997cd4e4302e48b727108923676&txTime=6B32FCB0
-#EXTINF:-1 tvg-id="hiqiu17" tvg-name="嗨球·NBA 骑士vs奇才 直播12" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png" group-title="嗨球·NBA",嗨球·NBA 骑士vs奇才 直播12
-https://hello.ooo0ooo.top/live/3931889.m3u8
-#EXTINF:-1 tvg-id="hiqiu18" tvg-name="嗨球·NBA 骑士vs奇才 高清12" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png" group-title="嗨球·NBA",嗨球·NBA 骑士vs奇才 高清12
-https://hello.ooo0ooo.top/play/3931889.m3u8
-#EXTINF:-1 tvg-id="hiqiu19" tvg-name="嗨球·NBA 魔术vs雄鹿 原声4" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/0dc24d08ef0b5584e0b70f967db64b36.png" group-title="嗨球·NBA",嗨球·NBA 魔术vs雄鹿 原声4
-https://pul-tenm.gkykp.com/live/hd-en-2-3931892.m3u8?txSecret=27bc002cb3aebec9028d51ba59ca52c8&txTime=6B32FCB0
-#EXTINF:-1 tvg-id="hiqiu20" tvg-name="嗨球·NBA 魔术vs雄鹿 直播2" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/0dc24d08ef0b5584e0b70f967db64b36.png" group-title="嗨球·NBA",嗨球·NBA 魔术vs雄鹿 直播2
-https://hello.ooo0ooo.top/live/3931892.m3u8
-#EXTINF:-1 tvg-id="hiqiu21" tvg-name="嗨球·NBA 魔术vs雄鹿 高清2" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/0dc24d08ef0b5584e0b70f967db64b36.png" group-title="嗨球·NBA",嗨球·NBA 魔术vs雄鹿 高清2
-https://hello.ooo0ooo.top/play/3931892.m3u8
-#EXTINF:-1 tvg-id="hiqiu22" tvg-name="嗨球·牙买超 蒙特歌湾联vs竞技联队 原声8" tvg-logo="https://cdn.sportnanoapi.com/football/team/ac96fe7fc9b7f370a318b00c980eb323.png" group-title="嗨球·牙买超",嗨球·牙买超 蒙特歌湾联vs竞技联队 原声8
-https://pul-tenm.gkykp.com/live/sd-1-4683569.m3u8?txSecret=ff2a970171895167bfd5c65f2fec923a&txTime=6B32FCB0
-#EXTINF:-1 tvg-id="hiqiu23" tvg-name="嗨球·牙买超 蒙特歌湾联vs竞技联队 直播13" tvg-logo="https://cdn.sportnanoapi.com/football/team/ac96fe7fc9b7f370a318b00c980eb323.png" group-title="嗨球·牙买超",嗨球·牙买超 蒙特歌湾联vs竞技联队 直播13
-https://hello.ooo0ooo.top/live/4683569.m3u8
-#EXTINF:-1 tvg-id="hiqiu24" tvg-name="嗨球·牙买超 蒙特歌湾联vs竞技联队 高清13" tvg-logo="https://cdn.sportnanoapi.com/football/team/ac96fe7fc9b7f370a318b00c980eb323.png" group-title="嗨球·牙买超",嗨球·牙买超 蒙特歌湾联vs竞技联队 高清13
-https://hello.ooo0ooo.top/play/4683569.m3u8
+#EXTINF:-1 tvg-id="hiqiu1" tvg-name="嗨球·澳女联 西悉尼流浪者女足vs堪培拉联女足 原声1" tvg-logo="https://cdn.sportnanoapi.com/football/team/1f0d56832a72a49d8e9e3506658ad67b.png" group-title="嗨球·澳女联",嗨球·澳女联 西悉尼流浪者女足vs堪培拉联女足 原声1
+https://pul-tenm.gkykp.com/live/hd-en-1-4625711.m3u8?txSecret=643403d680d56cfe0120827ddd7d65ac&txTime=6B335AE8
+#EXTINF:-1 tvg-id="hiqiu2" tvg-name="嗨球·澳女联 西悉尼流浪者女足vs堪培拉联女足 直播1" tvg-logo="https://cdn.sportnanoapi.com/football/team/1f0d56832a72a49d8e9e3506658ad67b.png" group-title="嗨球·澳女联",嗨球·澳女联 西悉尼流浪者女足vs堪培拉联女足 直播1
+https://hello.ooo0ooo.top/live/4625711.m3u8
+#EXTINF:-1 tvg-id="hiqiu3" tvg-name="嗨球·澳女联 西悉尼流浪者女足vs堪培拉联女足 高清1" tvg-logo="https://cdn.sportnanoapi.com/football/team/1f0d56832a72a49d8e9e3506658ad67b.png" group-title="嗨球·澳女联",嗨球·澳女联 西悉尼流浪者女足vs堪培拉联女足 高清1
+https://hello.ooo0ooo.top/play/4625711.m3u8
