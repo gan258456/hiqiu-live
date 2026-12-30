@@ -1,3 +1,41 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="hiqiu1" tvg-name="嗨球·葡超 本菲卡vs葡萄牙体育 原声9" tvg-logo="https://cdn.sportnanoapi.com/football/team/c7b9623315a04acbbb4666f4b6518845.png" group-title="嗨球·葡超",嗨球·葡超 本菲卡vs葡萄牙体育 原声9
-https://pul-tenm.gkykp.com/live/sd-1-4578285.m3u8?txSecret=2e42c58526352e231a5afb61b5f53a5f&txTime=6B358408
+#EXTINF:-1 tvg-id="hiqiu1" tvg-name="嗨球·NBA 灰熊vs马刺 原声24" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5150102b33043405b63b2e7c72759fa8.png" group-title="嗨球·NBA",嗨球·NBA 灰熊vs马刺 原声24
+https://pul-tenm.gkykp.com/live/hd-en-2-3931908.m3u8?txSecret=c5db0a09d283715e54ab43be1954f675&txTime=6B35C2D8
+#EXTINF:-1 tvg-id="hiqiu2" tvg-name="嗨球·NBA 独行侠vs热火 原声23" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/42d7b5ec22b2eb411d68f94a04eab742.png" group-title="嗨球·NBA",嗨球·NBA 独行侠vs热火 原声23
+https://pul-tenm.gkykp.com/live/hd-en-2-3931907.m3u8?txSecret=eff837e193fc285821fe2d1bb6bd436d&txTime=6B35C2D8
+#EXTINF:-1 tvg-id="hiqiu3" tvg-name="嗨球·NBA 雷霆vs雄鹿 原声25" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/319e03be75fee4098a83b1d0e01940b7.png" group-title="嗨球·NBA",嗨球·NBA 雷霆vs雄鹿 原声25
+https://pul-tenm.gkykp.com/live/hd-en-2-3931909.m3u8?txSecret=f6fe6f6708bcc32cd5578c1438e9b85e&txTime=6B35C2D8
+#EXTINF:-1 tvg-id="hiqiu4" tvg-name="嗨球·NCAA 亚利桑那州立大学vs南伊利诺大学 原声21" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/n7d0fb4a9ddd954d4e99468ae45f3defd.png" group-title="嗨球·NCAA",嗨球·NCAA 亚利桑那州立大学vs南伊利诺大学 原声21
+https://pul-tenm.gkykp.com/live/sd-2-3952802.m3u8?txSecret=6be47c858083bd53aebbc78fdc37c85f&txTime=6B35C2D8
+#EXTINF:-1 tvg-id="hiqiu5" tvg-name="嗨球·NCAA 加州大学尔湾分校vs加州州立弗雷斯诺分校 原声9" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/3623f97813f92214463237691477f56d.png" group-title="嗨球·NCAA",嗨球·NCAA 加州大学尔湾分校vs加州州立弗雷斯诺分校 原声9
+https://pul-tenm.gkykp.com/live/sd-2-3953916.m3u8?txSecret=3eda1985988df029dbb610c2a7128393&txTime=6B35C2D8
+#EXTINF:-1 tvg-id="hiqiu6" tvg-name="嗨球·NCAA 博伊西州立大学vs拉玛尔大学 原声26" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/3a227e3e4bf34f47bd6e030108a75db2.png" group-title="嗨球·NCAA",嗨球·NCAA 博伊西州立大学vs拉玛尔大学 原声26
+https://pul-tenm.gkykp.com/live/sd-2-3953292.m3u8?txSecret=ece1a07e4be3275a2c3b7a7d31aacc73&txTime=6B35C008
+#EXTINF:-1 tvg-id="hiqiu7" tvg-name="嗨球·NCAA 埃文斯维尔大学vs伊利诺州立大学 原声11" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/849fc62641e06100ebef402bde41cbf9.png" group-title="嗨球·NCAA",嗨球·NCAA 埃文斯维尔大学vs伊利诺州立大学 原声11
+https://pul-tenm.gkykp.com/live/sd-2-3952290.m3u8?txSecret=b1ae67ef0e170f05ee5187901d1f9ccb&txTime=6B35C2D8
+#EXTINF:-1 tvg-id="hiqiu8" tvg-name="嗨球·NCAA 堪萨斯大学vs新奥尔良大学 原声10" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/e37875b00a57abec6aaeff5b98f89971.png" group-title="嗨球·NCAA",嗨球·NCAA 堪萨斯大学vs新奥尔良大学 原声10
+https://pul-tenm.gkykp.com/live/sd-2-3952484.m3u8?txSecret=0846cb5d949e33d9ff47306c45295480&txTime=6B35C2D8
+#EXTINF:-1 tvg-id="hiqiu9" tvg-name="嗨球·NCAA 堪萨斯州立大学vs内布拉斯加奥马哈大学 原声16" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/0d1160c94e4741bebc26b0ae59731b7d.png" group-title="嗨球·NCAA",嗨球·NCAA 堪萨斯州立大学vs内布拉斯加奥马哈大学 原声16
+https://pul-tenm.gkykp.com/live/sd-2-3952758.m3u8?txSecret=42e1f7c3950904420343573a157d8b22&txTime=6B35C2D8
+#EXTINF:-1 tvg-id="hiqiu10" tvg-name="嗨球·NCAA 奥本大学vs摩根州立大学 原声17" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/6be4cf2b152d4b178639d812f3228ba1.png" group-title="嗨球·NCAA",嗨球·NCAA 奥本大学vs摩根州立大学 原声17
+https://pul-tenm.gkykp.com/live/sd-2-3953180.m3u8?txSecret=a912feb9c9c317a9040ec0413b695692&txTime=6B35C2D8
+#EXTINF:-1 tvg-id="hiqiu11" tvg-name="嗨球·NCAA 布拉德利大学vs瓦尔帕莱索大学 原声22" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/a489ff97736c1e0cfee107349c0a46b7.png" group-title="嗨球·NCAA",嗨球·NCAA 布拉德利大学vs瓦尔帕莱索大学 原声22
+https://pul-tenm.gkykp.com/live/sd-2-3952632.m3u8?txSecret=eb01309a093e2a1ea56c7971eb36154c&txTime=6B35C2D8
+#EXTINF:-1 tvg-id="hiqiu12" tvg-name="嗨球·NCAA 得州农工大学vs普雷里维尤农工大学 原声13" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/n799bf997bdeb8f96fe671db2eb19abe8.png" group-title="嗨球·NCAA",嗨球·NCAA 得州农工大学vs普雷里维尤农工大学 原声13
+https://pul-tenm.gkykp.com/live/sd-2-3951576.m3u8?txSecret=607db2de3f54cebf2a80c464d329c838&txTime=6B35C2D8
+#EXTINF:-1 tvg-id="hiqiu13" tvg-name="嗨球·NCAA 爱荷华大学vs南达科他大学 原声12" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/167ceec58ef1bea19f6887741fbcc9bf.png" group-title="嗨球·NCAA",嗨球·NCAA 爱荷华大学vs南达科他大学 原声12
+https://pul-tenm.gkykp.com/live/sd-2-3952115.m3u8?txSecret=c8791bfeff4cb80029ab1b25776da592&txTime=6B35C2D8
+#EXTINF:-1 tvg-id="hiqiu14" tvg-name="嗨球·NCAA 犹他州立大学vs太平洋大学 原声27" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/09cc1d375236476ba0ac885b66b11bff.png" group-title="嗨球·NCAA",嗨球·NCAA 犹他州立大学vs太平洋大学 原声27
+https://pul-tenm.gkykp.com/live/sd-2-3953910.m3u8?txSecret=82bc527eb2e33d015ce78fd1e37874ef&txTime=6B35C008
+#EXTINF:-1 tvg-id="hiqiu15" tvg-name="嗨球·NCAA 科罗拉多大学vs丹佛大学 原声5" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/10eb3caf422d16dc43d0a9999eebf606.png" group-title="嗨球·NCAA",嗨球·NCAA 科罗拉多大学vs丹佛大学 原声5
+https://pul-tenm.gkykp.com/live/sd-2-3953219.m3u8?txSecret=a33a347d6e1158d09f366562e2ee964e&txTime=6B35C2D8
+#EXTINF:-1 tvg-id="hiqiu16" tvg-name="嗨球·NCAA 范德比尔特大学vs艾尔康州立大学 原声7" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/731ff5768ddd3bab57fa4026a4581438.png" group-title="嗨球·NCAA",嗨球·NCAA 范德比尔特大学vs艾尔康州立大学 原声7
+https://pul-tenm.gkykp.com/live/sd-2-3952170.m3u8?txSecret=a77f2a7c403fd5d30371b12cb62e399e&txTime=6B35C2D8
+#EXTINF:-1 tvg-id="hiqiu17" tvg-name="嗨球·NCAA 莫瑞州立大学vs伊利诺芝加哥分校 原声2" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5625bcf57cda38b6ef3a8388f991f867.png" group-title="嗨球·NCAA",嗨球·NCAA 莫瑞州立大学vs伊利诺芝加哥分校 原声2
+https://pul-tenm.gkykp.com/live/sd-2-3953498.m3u8?txSecret=91ac49089221b0e537a63ba86b6c9cf9&txTime=6B35C2D8
+#EXTINF:-1 tvg-id="hiqiu18" tvg-name="嗨球·NCAA 阿肯色大学vs里奥格兰德河谷大学 原声4" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/978edcd4f996b594d1e639a456e459f1.png" group-title="嗨球·NCAA",嗨球·NCAA 阿肯色大学vs里奥格兰德河谷大学 原声4
+https://pul-tenm.gkykp.com/live/sd-2-3953100.m3u8?txSecret=bb66eca66d4477eabea9d506100f9d35&txTime=6B35C2D8
+#EXTINF:-1 tvg-id="hiqiu19" tvg-name="嗨球·NBA 国王vs76人 原声20" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1fc010aba7ac510b5364e5f76ca4f060.png" group-title="嗨球·NBA",嗨球·NBA 国王vs76人 原声20
+https://pul-tenm.gkykp.com/live/hd-en-2-3931911.m3u8?txSecret=de82fe8e93a57f73479ec29e60670544&txTime=6B35C2D8
+#EXTINF:-1 tvg-id="hiqiu20" tvg-name="嗨球·NBA 开拓者vs篮网 原声1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4512175b1415f69816e816160093bcc0.png" group-title="嗨球·NBA",嗨球·NBA 开拓者vs篮网 原声1
+https://pul-tenm.gkykp.com/live/hd-en-2-3931910.m3u8?txSecret=04707e78230a319c2433cb1a32199ddb&txTime=6B35C2D8
