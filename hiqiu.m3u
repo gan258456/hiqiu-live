@@ -1,21 +1,35 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="hiqiu1" tvg-name="嗨球·NBA 黄蜂vs马刺 原声6" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/e52f6ac53681289c91703501a960cb3c.png" group-title="嗨球·NBA",嗨球·NBA 黄蜂vs马刺 原声6
-https://pul-tenm.gkykp.com/live/hd-en-2-3931919.m3u8?txSecret=3dbee90590fd0cb9d4ec61bcd8d45700&txTime=6B37EE50
-#EXTINF:-1 tvg-id="hiqiu2" tvg-name="嗨球·NBA 黄蜂vs马刺 直播6" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/e52f6ac53681289c91703501a960cb3c.png" group-title="嗨球·NBA",嗨球·NBA 黄蜂vs马刺 直播6
-https://hello.ooo0ooo.top/live/3931919.m3u8
-#EXTINF:-1 tvg-id="hiqiu3" tvg-name="嗨球·NBA 黄蜂vs马刺 高清6" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/e52f6ac53681289c91703501a960cb3c.png" group-title="嗨球·NBA",嗨球·NBA 黄蜂vs马刺 高清6
-https://hello.ooo0ooo.top/play/3931919.m3u8
-#EXTINF:-1 tvg-id="hiqiu4" tvg-name="嗨球·NCAA 佐治亚州立vs南密西西比大学 原声5" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/e0ad34577326a5c9fc33eafe5cda78b5.png" group-title="嗨球·NCAA",嗨球·NCAA 佐治亚州立vs南密西西比大学 原声5
-https://pul-tenm.gkykp.com/live/sd-2-3951915.m3u8?txSecret=392cdfe4562ebaa7f1270e9677c0236a&txTime=6B37EE50
-#EXTINF:-1 tvg-id="hiqiu5" tvg-name="嗨球·NCAA 佐治亚州立vs南密西西比大学 直播12" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/e0ad34577326a5c9fc33eafe5cda78b5.png" group-title="嗨球·NCAA",嗨球·NCAA 佐治亚州立vs南密西西比大学 直播12
-https://hello.ooo0ooo.top/live/3951915.m3u8
-#EXTINF:-1 tvg-id="hiqiu6" tvg-name="嗨球·NCAA 哥伦比亚大学vs劳伦斯学院 直播11" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/a207a22d968c060ac16e721fd864bbee.png" group-title="嗨球·NCAA",嗨球·NCAA 哥伦比亚大学vs劳伦斯学院 直播11
-https://hello.ooo0ooo.top/live/3952479.m3u8
-#EXTINF:-1 tvg-id="hiqiu7" tvg-name="嗨球·NCAA 阿帕拉契亚州立大学vs特洛伊大学 直播10" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ffaaf72f006d0ae6676759842e04d4a7.png" group-title="嗨球·NCAA",嗨球·NCAA 阿帕拉契亚州立大学vs特洛伊大学 直播10
-https://hello.ooo0ooo.top/live/3953072.m3u8
-#EXTINF:-1 tvg-id="hiqiu8" tvg-name="嗨球·沙特超 吉达联合vs布赖代合作 原声2" tvg-logo="https://cdn.sportnanoapi.com/football/team/dea986d20115216c05d1a45ba9a6162e.png" group-title="嗨球·沙特超",嗨球·沙特超 吉达联合vs布赖代合作 原声2
-https://pul-tenm.gkykp.com/live/sd-1-4599688.m3u8?txSecret=7c4c4a98d9bf77ef608abc5cdec247fc&txTime=6B37EE50
-#EXTINF:-1 tvg-id="hiqiu9" tvg-name="嗨球·沙特超 吉达联合vs布赖代合作 直播5" tvg-logo="https://cdn.sportnanoapi.com/football/team/dea986d20115216c05d1a45ba9a6162e.png" group-title="嗨球·沙特超",嗨球·沙特超 吉达联合vs布赖代合作 直播5
-https://hello.ooo0ooo.top/live/4599688.m3u8
-#EXTINF:-1 tvg-id="hiqiu10" tvg-name="嗨球·沙特超 吉达联合vs布赖代合作 高清5" tvg-logo="https://cdn.sportnanoapi.com/football/team/dea986d20115216c05d1a45ba9a6162e.png" group-title="嗨球·沙特超",嗨球·沙特超 吉达联合vs布赖代合作 高清5
-https://hello.ooo0ooo.top/play/4599688.m3u8
+#EXTINF:-1 tvg-id="hiqiu1" tvg-name="嗨球·NBA 国王vs篮网 原声1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1fc010aba7ac510b5364e5f76ca4f060.png" group-title="嗨球·NBA",嗨球·NBA 国王vs篮网 原声1
+https://pul-tenm.gkykp.com/live/hd-en-2-3931924.m3u8?txSecret=7e8bff03fd2edb9d56adae423ac23a6b&txTime=6B383AB8
+#EXTINF:-1 tvg-id="hiqiu2" tvg-name="嗨球·NBA 国王vs篮网 直播6" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1fc010aba7ac510b5364e5f76ca4f060.png" group-title="嗨球·NBA",嗨球·NBA 国王vs篮网 直播6
+https://hello.ooo0ooo.top/live/3931924.m3u8
+#EXTINF:-1 tvg-id="hiqiu3" tvg-name="嗨球·NBA 国王vs篮网 高清6" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1fc010aba7ac510b5364e5f76ca4f060.png" group-title="嗨球·NBA",嗨球·NBA 国王vs篮网 高清6
+https://hello.ooo0ooo.top/play/3931924.m3u8
+#EXTINF:-1 tvg-id="hiqiu4" tvg-name="嗨球·NCAA 东华盛顿大学vs南犹他大学 原声7" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f9ba3106a4913b8517557959f130d1d9.png" group-title="嗨球·NCAA",嗨球·NCAA 东华盛顿大学vs南犹他大学 原声7
+https://pul-tenm.gkykp.com/live/sd-2-3953701.m3u8?txSecret=a916715313f8e010a34239d0d308c7c5&txTime=6B383AB8
+#EXTINF:-1 tvg-id="hiqiu5" tvg-name="嗨球·NCAA 东华盛顿大学vs南犹他大学 直播4" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f9ba3106a4913b8517557959f130d1d9.png" group-title="嗨球·NCAA",嗨球·NCAA 东华盛顿大学vs南犹他大学 直播4
+https://hello.ooo0ooo.top/live/3953701.m3u8
+#EXTINF:-1 tvg-id="hiqiu6" tvg-name="嗨球·NCAA 佛罗里达大西洋大学vs夏洛特大学 原声6" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/435908f83074430b9a44259dbc376efc.png" group-title="嗨球·NCAA",嗨球·NCAA 佛罗里达大西洋大学vs夏洛特大学 原声6
+https://pul-tenm.gkykp.com/live/sd-2-3953706.m3u8?txSecret=ac271f20f315b29845ed4d67514430a2&txTime=6B383AB8
+#EXTINF:-1 tvg-id="hiqiu7" tvg-name="嗨球·NCAA 佛罗里达大西洋大学vs夏洛特大学 直播9" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/435908f83074430b9a44259dbc376efc.png" group-title="嗨球·NCAA",嗨球·NCAA 佛罗里达大西洋大学vs夏洛特大学 直播9
+https://hello.ooo0ooo.top/live/3953706.m3u8
+#EXTINF:-1 tvg-id="hiqiu8" tvg-name="嗨球·NCAA 加州大学河滨分校vs加州科大 原声8" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/43decda2fcf3e98f66dbe87285a20c23.png" group-title="嗨球·NCAA",嗨球·NCAA 加州大学河滨分校vs加州科大 原声8
+https://pul-tenm.gkykp.com/live/sd-2-3953095.m3u8?txSecret=3eb5bb3ab77d8416b0feb3c24fa618b0&txTime=6B383AB8
+#EXTINF:-1 tvg-id="hiqiu9" tvg-name="嗨球·NCAA 加州大学河滨分校vs加州科大 直播8" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/43decda2fcf3e98f66dbe87285a20c23.png" group-title="嗨球·NCAA",嗨球·NCAA 加州大学河滨分校vs加州科大 直播8
+https://hello.ooo0ooo.top/live/3953095.m3u8
+#EXTINF:-1 tvg-id="hiqiu10" tvg-name="嗨球·NCAA 加州州立大学长滩分校vs加州大学尔湾分校 原声3" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/994b9eab2efde5787d302396299c60c5.png" group-title="嗨球·NCAA",嗨球·NCAA 加州州立大学长滩分校vs加州大学尔湾分校 原声3
+https://pul-tenm.gkykp.com/live/sd-2-3952664.m3u8?txSecret=2f614af1433be0400c70487ab04e13bf&txTime=6B383AB8
+#EXTINF:-1 tvg-id="hiqiu11" tvg-name="嗨球·NCAA 加州州立大学长滩分校vs加州大学尔湾分校 直播7" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/994b9eab2efde5787d302396299c60c5.png" group-title="嗨球·NCAA",嗨球·NCAA 加州州立大学长滩分校vs加州大学尔湾分校 直播7
+https://hello.ooo0ooo.top/live/3952664.m3u8
+#EXTINF:-1 tvg-id="hiqiu12" tvg-name="嗨球·NCAA 杰克逊维尔州立大学vs中田纳西州立大学 原声2" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/a0140431f709cb7d7caab1b9cadbb9ec.png" group-title="嗨球·NCAA",嗨球·NCAA 杰克逊维尔州立大学vs中田纳西州立大学 原声2
+https://pul-tenm.gkykp.com/live/sd-2-3952834.m3u8?txSecret=079ee4b3611ec8750ac6b3afa7a359fd&txTime=6B383AB8
+#EXTINF:-1 tvg-id="hiqiu13" tvg-name="嗨球·NCAA 杰克逊维尔州立大学vs中田纳西州立大学 直播10" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/a0140431f709cb7d7caab1b9cadbb9ec.png" group-title="嗨球·NCAA",嗨球·NCAA 杰克逊维尔州立大学vs中田纳西州立大学 直播10
+https://hello.ooo0ooo.top/live/3952834.m3u8
+#EXTINF:-1 tvg-id="hiqiu14" tvg-name="嗨球·NCAA 肯尼索州立vs西肯塔基 原声9" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/83f965fb903444c395778fc180ed704a.png" group-title="嗨球·NCAA",嗨球·NCAA 肯尼索州立vs西肯塔基 原声9
+https://pul-tenm.gkykp.com/live/sd-2-3953367.m3u8?txSecret=638e1e01c207c92913dfe64df31c1853&txTime=6B383AB8
+#EXTINF:-1 tvg-id="hiqiu15" tvg-name="嗨球·NCAA 肯尼索州立vs西肯塔基 直播11" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/83f965fb903444c395778fc180ed704a.png" group-title="嗨球·NCAA",嗨球·NCAA 肯尼索州立vs西肯塔基 直播11
+https://hello.ooo0ooo.top/live/3953367.m3u8
+#EXTINF:-1 tvg-id="hiqiu16" tvg-name="嗨球·NCAA 蒙大拿大学vs北科罗拉多大学 原声10" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/2149e608896ada2c3f8dd7004883df8d.png" group-title="嗨球·NCAA",嗨球·NCAA 蒙大拿大学vs北科罗拉多大学 原声10
+https://pul-tenm.gkykp.com/live/sd-2-3953207.m3u8?txSecret=fd536fb51bb02f552adc13d1a510b894&txTime=6B383AB8
+#EXTINF:-1 tvg-id="hiqiu17" tvg-name="嗨球·NCAA 蒙大拿大学vs北科罗拉多大学 直播12" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/2149e608896ada2c3f8dd7004883df8d.png" group-title="嗨球·NCAA",嗨球·NCAA 蒙大拿大学vs北科罗拉多大学 直播12
+https://hello.ooo0ooo.top/live/3953207.m3u8
